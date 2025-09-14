@@ -9,3 +9,7 @@ langchain-groq
 langchain-community
 duckduckgo-search
 requests
+chromadb
+sentence-transformers
+PyPDF2
+Werkzeug
