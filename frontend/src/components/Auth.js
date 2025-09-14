@@ -175,7 +175,7 @@ const Auth = () => {
                                         placeholder="Username"
                                         value={formData.username}
                                         onChange={handleInputChange}
-                                        required
+                                        required={isLogin}
                                     />
                                     <i className="input-icon">👤</i>
                                 </div>
@@ -187,7 +187,7 @@ const Auth = () => {
                                         placeholder="Password"
                                         value={formData.password}
                                         onChange={handleInputChange}
-                                        required
+                                        required={isLogin}
                                     />
                                     <i className="input-icon">🔒</i>
                                 </div>
@@ -206,7 +206,7 @@ const Auth = () => {
                                         placeholder="Username"
                                         value={formData.username}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">👤</i>
                                 </div>
@@ -218,7 +218,7 @@ const Auth = () => {
                                         placeholder="Email"
                                         value={formData.email}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">📧</i>
                                 </div>
@@ -231,7 +231,7 @@ const Auth = () => {
                                             placeholder="First Name"
                                             value={formData.first_name}
                                             onChange={handleInputChange}
-                                            required
+                                            required={!isLogin}
                                         />
                                         <i className="input-icon">👥</i>
                                     </div>
@@ -243,7 +243,7 @@ const Auth = () => {
                                             placeholder="Last Name"
                                             value={formData.last_name}
                                             onChange={handleInputChange}
-                                            required
+                                            required={!isLogin}
                                         />
                                         <i className="input-icon">👥</i>
                                     </div>
@@ -256,7 +256,7 @@ const Auth = () => {
                                         placeholder="Phone Number"
                                         value={formData.phone}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">📞</i>
                                 </div>
@@ -268,7 +268,7 @@ const Auth = () => {
                                         placeholder="Address"
                                         value={formData.address}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">🏠</i>
                                 </div>
@@ -281,7 +281,7 @@ const Auth = () => {
                                             placeholder="Date of Birth"
                                             value={formData.date_of_birth}
                                             onChange={handleInputChange}
-                                            required
+                                            required={!isLogin}
                                         />
                                         <i className="input-icon">📅</i>
                                     </div>
@@ -293,7 +293,7 @@ const Auth = () => {
                                             placeholder="Occupation"
                                             value={formData.occupation}
                                             onChange={handleInputChange}
-                                            required
+                                            required={!isLogin}
                                         />
                                         <i className="input-icon">💼</i>
                                     </div>
@@ -306,7 +306,7 @@ const Auth = () => {
                                         placeholder="Password"
                                         value={formData.password}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">🔒</i>
                                 </div>
@@ -318,7 +318,7 @@ const Auth = () => {
                                         placeholder="Confirm Password"
                                         value={formData.confirmPassword}
                                         onChange={handleInputChange}
-                                        required
+                                        required={!isLogin}
                                     />
                                     <i className="input-icon">🔒</i>
                                 </div>
