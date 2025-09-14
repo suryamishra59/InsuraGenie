@@ -83,16 +83,16 @@ def log_request_response(endpoint, method, user_id=None, request_data=None, resp
     else:
         logger.info(f"API Request - {log_data}")
 
-def log_database_operation(operation, table, record_id=None, error=None):
+def log_database_operation(operation, table, record_id=None, user_id=None, error=None, details=None):
     """
     Log database operations.
     """
     logger = logging.getLogger('insuragenie.database')
     
     if error:
-        logger.error(f"DB Error - Operation: {operation}, Table: {table}, ID: {record_id}, Error: {error}")
+        logger.error(f"DB Error - Operation: {operation}, Table: {table}, ID: {record_id}, User: {user_id}, Error: {error}")
     else:
-        logger.info(f"DB Operation - {operation} on {table}, ID: {record_id}")
+        logger.info(f"DB Operation - {operation} on {table}, ID: {record_id}, User: {user_id}, Details: {details}")
 
 def log_auth_event(event_type, username=None, user_id=None, success=True, error=None):
     """
