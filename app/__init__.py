@@ -1,7 +1,3 @@
-from app.claim_submission import claim_submission_bp
-from app.knowledge_retrieval import knowledge_retrieval_bp
-from app.policy_retrieval import policy_retrieval_bp
-from app import main
 from flask import Flask
 from dotenv import load_dotenv
 import os
@@ -18,7 +14,7 @@ app = Flask(__name__)
 
 # Configuration
 app.config['GROQ_API_KEY'] = os.getenv('GROQ_API_KEY')
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///insuragenie.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{os.path.abspath("InsuraGenie.db")}'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 app.config['JWT_SECRET_KEY'] = os.getenv('JWT_SECRET_KEY', 'a-super-secret-key')
 
@@ -31,9 +27,9 @@ jwt = JWTManager(app)
 init_db(app)
 
 # Import the routes from the different modules
+from app import main
+from app.chat import chat_bp
 
 # Register the blueprints for each feature
 app.register_blueprint(auth_bp, url_prefix='/auth')
-app.register_blueprint(policy_retrieval_bp, url_prefix='/policy')
-app.register_blueprint(knowledge_retrieval_bp, url_prefix='/knowledge')
-app.register_blueprint(claim_submission_bp, url_prefix='/claim')
+app.register_blueprint(chat_bp, url_prefix='/api')

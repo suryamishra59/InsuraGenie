@@ -4,3 +4,8 @@ groq
 Flask-SQLAlchemy
 Flask-JWT-Extended
 Flask-Bcrypt
+langchain
+langchain-groq
+langchain-community
+duckduckgo-search
+requests
