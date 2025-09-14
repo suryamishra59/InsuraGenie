@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
+import { useAuthContext } from '../context';
 import './Auth.css';
 
 const Auth = () => {
+    const { isLoading, error, login, register, clearError } = useAuthContext();
     const [isLogin, setIsLogin] = useState(true);
-    const [isLoading, setIsLoading] = useState(false);
-    const [error, setError] = useState('');
+    const [localError, setLocalError] = useState('');
     const [formData, setFormData] = useState({
         username: '',
         email: '',
@@ -24,38 +25,37 @@ const Auth = () => {
             ...formData,
             [e.target.name]: e.target.value
         });
-        // Clear error when user starts typing
-        if (error) setError('');
+        // Clear both local and context errors when user starts typing
+        if (error) clearError();
+        if (localError) setLocalError('');
     };
 
     const validateForm = () => {
         if (!isLogin) {
-            // Registration validation
             if (formData.password !== formData.confirmPassword) {
-                setError('Passwords do not match');
+                setLocalError('Passwords do not match');
                 return false;
             }
             if (formData.password.length < 6) {
-                setError('Password must be at least 6 characters long');
+                setLocalError('Password must be at least 6 characters long');
                 return false;
             }
             if (!formData.username || !formData.email || !formData.first_name || !formData.last_name) {
-                setError('Please fill in all required fields');
+                setLocalError('Please fill in all required fields');
                 return false;
             }
-            // Basic email validation
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!emailRegex.test(formData.email)) {
-                setError('Please enter a valid email address');
+                setLocalError('Please enter a valid email address');
                 return false;
             }
         } else {
-            // Login validation
             if (!formData.username || !formData.password) {
-                setError('Please enter both username and password');
+                setLocalError('Please enter both username and password');
                 return false;
             }
         }
+        setLocalError('');
         return true;
     };
 
@@ -66,22 +66,19 @@ const Auth = () => {
             return;
         }
 
-        setIsLoading(true);
-        setError('');
+        clearError();
 
         try {
-            const baseURL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
-            const endpoint = isLogin ? '/auth/login' : '/auth/register';
-
-            let requestData;
-
             if (isLogin) {
-                requestData = {
+                // Login
+                const credentials = {
                     username: formData.username,
                     password: formData.password
                 };
+                await login(credentials);
+                console.log('Login successful');
             } else {
-                requestData = {
+                const userData = {
                     username: formData.username,
                     email: formData.email,
                     password: formData.password,
@@ -94,58 +91,32 @@ const Auth = () => {
                         occupation: formData.occupation
                     }
                 };
-            }
-
-            const response = await fetch(`${baseURL}${endpoint}`, {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify(requestData),
-            });
-
-            const data = await response.json();
-
-            if (response.ok) {
-                console.log('Success:', data);
-
-                if (isLogin) {
-                    // Store token and user info
-                    localStorage.setItem('access_token', data.access_token);
-                    localStorage.setItem('user', JSON.stringify(data.user));
-                    console.log('Login successful:', data.user);
-                    // Here you would typically redirect to the main app
-                } else {
-                    console.log('Registration successful:', data.user);
-                    // Automatically switch to login form after successful registration
-                    setIsLogin(true);
-                    setFormData({
-                        username: formData.username,
-                        email: '',
-                        password: '',
-                        confirmPassword: '',
-                        first_name: '',
-                        last_name: '',
-                        phone: '',
-                        address: '',
-                        date_of_birth: '',
-                        occupation: ''
-                    });
-                }
-            } else {
-                setError(data.error || 'Something went wrong');
+                await register(userData);
+                console.log('Registration successful');
+                // Switch to login form after successful registration
+                setIsLogin(true);
+                setFormData({
+                    username: formData.username,
+                    email: '',
+                    password: '',
+                    confirmPassword: '',
+                    first_name: '',
+                    last_name: '',
+                    phone: '',
+                    address: '',
+                    date_of_birth: '',
+                    occupation: ''
+                });
             }
         } catch (error) {
-            console.error('Error:', error);
-            setError('Network error. Please try again.');
-        } finally {
-            setIsLoading(false);
+            console.error('Authentication error:', error);
         }
     };
 
     const toggleForm = () => {
         setIsLogin(!isLogin);
-        setError('');
+        setLocalError('');
+        clearError();
         setFormData({
             username: '',
             email: '',
@@ -187,9 +158,9 @@ const Auth = () => {
                     </div>
 
                     <form className="auth-form" onSubmit={handleSubmit}>
-                        {error && (
+                        {(error || localError) && (
                             <div className="error-message">
-                                {error}
+                                {error || localError}
                             </div>
                         )}
 
