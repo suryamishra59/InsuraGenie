@@ -1,0 +1,6 @@
+Flask
+python-dotenv
+groq
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Bcrypt
