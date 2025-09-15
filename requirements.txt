@@ -1,0 +1,16 @@
+Flask
+Flask-CORS
+python-dotenv
+groq
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-Bcrypt
+langchain
+langchain-groq
+langchain-community
+duckduckgo-search
+requests
+chromadb
+sentence-transformers
+PyPDF2
+Werkzeug

@@ -1,0 +1,2369 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "email": "john.doe@email.com",
+      "password_hash": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LeHNvMG7vGzSfZcE2",
+      "created_at": "2023-01-15T08:30:00Z",
+      "is_active": true,
+      "profile": {
+        "first_name": "John",
+        "last_name": "Doe",
+        "phone": "+1-555-0101",
+        "address": "123 Main St, Anytown, ST 12345",
+        "date_of_birth": "1985-05-15",
+        "occupation": "Software Engineer"
+      }
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "email": "jane.smith@email.com",
+      "password_hash": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LeHNvMG7vGzSfZcE2",
+      "created_at": "2023-02-20T14:45:00Z",
+      "is_active": true,
+      "profile": {
+        "first_name": "Jane",
+        "last_name": "Smith",
+        "phone": "+1-555-0202",
+        "address": "456 Oak Ave, Springfield, ST 23456",
+        "date_of_birth": "1990-08-22",
+        "occupation": "Teacher"
+      }
+    },
+    {
+      "id": 3,
+      "username": "bob_johnson",
+      "email": "bob.johnson@email.com",
+      "password_hash": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LeHNvMG7vGzSfZcE2",
+      "created_at": "2023-03-10T10:15:00Z",
+      "is_active": true,
+      "profile": {
+        "first_name": "Bob",
+        "last_name": "Johnson",
+        "phone": "+1-555-0303",
+        "address": "789 Pine St, Riverside, ST 34567",
+        "date_of_birth": "1978-12-05",
+        "occupation": "Mechanic"
+      }
+    },
+    {
+      "id": 4,
+      "username": "alice_brown",
+      "email": "alice.brown@email.com",
+      "password_hash": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LeHNvMG7vGzSfZcE2",
+      "created_at": "2023-04-05T16:20:00Z",
+      "is_active": true,
+      "profile": {
+        "first_name": "Alice",
+        "last_name": "Brown",
+        "phone": "+1-555-0404",
+        "address": "321 Elm Dr, Hilltown, ST 45678",
+        "date_of_birth": "1992-03-18",
+        "occupation": "Nurse"
+      }
+    },
+    {
+      "id": 5,
+      "username": "charlie_wilson",
+      "email": "charlie.wilson@email.com",
+      "password_hash": "$2b$12$LQv3c1yqBWVHxkd0LHAkCOYz6TtxMQJqhN8/LeHNvMG7vGzSfZcE2",
+      "created_at": "2023-05-12T09:30:00Z",
+      "is_active": true,
+      "profile": {
+        "first_name": "Charlie",
+        "last_name": "Wilson",
+        "phone": "+1-555-0505",
+        "address": "654 Maple Ln, Lakewood, ST 56789",
+        "date_of_birth": "1987-07-30",
+        "occupation": "Accountant"
+      }
+    },
+    {
+      "username": "testuser_cgaqkkxx",
+      "email": "testuser_cgaqkkxx@example.com",
+      "password_hash": "scrypt:32768:8:1$2hn7hv4BX9hku4Jm$8e2d1b55ee0b179300679521d4c4e3d5a741862bfb4be260aded71f04108e9f30990374cd7c215f597f6e97e12f2d241c45c2a8b1a4f5231ca7b5456913bdc54",
+      "is_active": true,
+      "profile": {},
+      "id": 6,
+      "created_at": "2025-09-14T11:23:43.061369+00:00",
+      "updated_at": "2025-09-14T11:23:43.061369+00:00"
+    },
+    {
+      "username": "testuser_vteucjuf",
+      "email": "testuser_vteucjuf@example.com",
+      "password_hash": "scrypt:32768:8:1$T63rg2TnNkOAtsZb$d7b8874babc96220ee76e8598bf46f64ac5235c2a4368a6e152d7a52783da8b953df82f76fbf51bc34432d68a3c361a3fc3547cd2fc6a275b5ea70e427baf568",
+      "is_active": true,
+      "profile": {},
+      "id": 7,
+      "created_at": "2025-09-14T11:30:44.182764+00:00",
+      "updated_at": "2025-09-14T11:30:44.182764+00:00"
+    },
+    {
+      "username": "testuser_ofrsfjkn",
+      "email": "testuser_ofrsfjkn@example.com",
+      "password_hash": "scrypt:32768:8:1$HZUGXDkZ2F1ERkBN$15305bda8889a39ee0b45b293d3830d94267715c37efa2d642f09a5b36948ab04859904d260f41cca2e4d934c0425dc93572532b758a68d70092902df90c497b",
+      "is_active": true,
+      "profile": {},
+      "id": 8,
+      "created_at": "2025-09-14T11:35:50.223904+00:00",
+      "updated_at": "2025-09-14T11:35:50.223904+00:00"
+    },
+    {
+      "username": "testuser_lehtcwnc",
+      "email": "testuser_lehtcwnc@example.com",
+      "password_hash": "scrypt:32768:8:1$caFj2DIWSVzLW8Jv$97b3ea2f39c280fa017e741c5b6cb92cc18f7357caf9e8e17dea6f1c5d083d22bded49c1ae1ede70f74c2cb38f9b4ab3d67d6a3b9108518ff6dd2b80e3fa7cda",
+      "is_active": true,
+      "profile": {},
+      "id": 9,
+      "created_at": "2025-09-14T11:37:53.276134+00:00",
+      "updated_at": "2025-09-14T11:37:53.276134+00:00"
+    },
+    {
+      "username": "testuser_wswkbpqr",
+      "email": "testuser_wswkbpqr@example.com",
+      "password_hash": "scrypt:32768:8:1$hFepzTzmePHaCba8$9660d4cfce0c281251bcec37eaa6ce15cb68ceaf91fbb09278a7c0e189711c454f9860a14510aa227b1a74cd8dd4795eba4930dbe9fa5e37c67a8dd00913b48f",
+      "is_active": true,
+      "profile": {},
+      "id": 10,
+      "created_at": "2025-09-14T11:47:01.138696+00:00",
+      "updated_at": "2025-09-14T11:47:01.138696+00:00"
+    },
+    {
+      "username": "testuser_tugvtwdd",
+      "email": "testuser_tugvtwdd@example.com",
+      "password_hash": "scrypt:32768:8:1$0QTpZIRW3t5j4cO6$60f7ee81345c5b7ccdebbf9874a20d528f1676dd1efb0989bd47b9a1fc21dda06c9aa078855c56690529afbc4e70b17f8040290131afdb093ff681cff593cefb",
+      "is_active": true,
+      "profile": {},
+      "id": 11,
+      "created_at": "2025-09-14T11:50:48.849328+00:00",
+      "updated_at": "2025-09-14T11:50:48.849328+00:00"
+    },
+    {
+      "username": "testuser_aogbyncn",
+      "email": "testuser_aogbyncn@example.com",
+      "password_hash": "scrypt:32768:8:1$XrVCwKvKietUZ4xd$2c2ceb970c9c117b0bc5ff87317b9909833387da0d8035d18a605e2d42287755cad96a6d0012f858dde9e13efd6e72a6cc0994dfc241734150af2f7a3d2a6141",
+      "is_active": true,
+      "profile": {},
+      "id": 12,
+      "created_at": "2025-09-14T11:56:55.997541+00:00",
+      "updated_at": "2025-09-14T11:56:55.997541+00:00"
+    },
+    {
+      "username": "testuser_szrnjndk",
+      "email": "testuser_szrnjndk@example.com",
+      "password_hash": "scrypt:32768:8:1$uaUYadrJKff8YGLj$22728e243d023f77bf2fea3d64ff371f77fa9a55fa46d133b56f460d71f7511041eae78344e210edb2401aa3785949b043b2b1382bb3b6793da175c8eb1bec2c",
+      "is_active": true,
+      "profile": {},
+      "id": 13,
+      "created_at": "2025-09-14T11:58:13.731230+00:00",
+      "updated_at": "2025-09-14T11:58:13.731230+00:00"
+    },
+    {
+      "username": "testuser_fdwvqelg",
+      "email": "testuser_fdwvqelg@example.com",
+      "password_hash": "scrypt:32768:8:1$ZMBQUdAFuyyQnyGn$42930601e313bf5b952148019f302a2f790d93f74f6d2536d015989903a5c198b8940c4eabb6f2adbd9fb0775a9ccdde5206da9ec7f12c7745d62c0905ffa7da",
+      "is_active": true,
+      "profile": {},
+      "id": 14,
+      "created_at": "2025-09-14T12:02:44.316422+00:00",
+      "updated_at": "2025-09-14T12:02:44.316422+00:00"
+    },
+    {
+      "username": "testuser_wwmpgfrf",
+      "email": "testuser_wwmpgfrf@example.com",
+      "password_hash": "scrypt:32768:8:1$fCQs5Md1oJ5IYywl$d3575cd092b1187c15d282fd5f9e5f9fd4aca03299fe4707a24a108d62e237128902a2f01695acabaad9c1726bd61d7795e5143b15a6f7b326901857a333db28",
+      "is_active": true,
+      "profile": {},
+      "id": 15,
+      "created_at": "2025-09-14T12:06:17.554260+00:00",
+      "updated_at": "2025-09-14T12:06:17.554260+00:00"
+    },
+    {
+      "username": "testuser_sncweirw",
+      "email": "testuser_sncweirw@example.com",
+      "password_hash": "scrypt:32768:8:1$8emAua9v9yBCGd7Q$2d07f5b37042c56a74647e4b1b887e4a24112e2719af5240c0034d1b61029b8b30b652e7f814a9c926cef7787a5eceee9680477ab016399dcc28bdc66dafd051",
+      "is_active": true,
+      "profile": {},
+      "id": 16,
+      "created_at": "2025-09-14T12:21:42.555884+00:00",
+      "updated_at": "2025-09-14T12:21:42.555884+00:00"
+    },
+    {
+      "username": "testuser_dilbvbik",
+      "email": "testuser_dilbvbik@example.com",
+      "password_hash": "scrypt:32768:8:1$eopvTSusRMQZndru$59a1582097c6a295c4b1a3c708d130fa977dd6ea7dbf6accf206879541ed7287f66cdae5495af0eb1a60bdac8cf9f06ba4df42c4ac58c360d6615e28510cb12f",
+      "is_active": true,
+      "profile": {},
+      "id": 17,
+      "created_at": "2025-09-14T12:29:38.307948+00:00",
+      "updated_at": "2025-09-14T12:29:38.307948+00:00"
+    },
+    {
+      "username": "testuser_gyiobyid",
+      "email": "testuser_gyiobyid@example.com",
+      "password_hash": "scrypt:32768:8:1$lAis5RIj5DigEoXB$ab89fd46e8c23582bdd2564d9ca9fb72bb58c3929066936aca350ce7db1d0f1edb89b23ae81c7b1e3b1286f75b5d00afd2acf6c4dfc29413548908511fd59484",
+      "is_active": true,
+      "profile": {},
+      "id": 18,
+      "created_at": "2025-09-14T12:32:34.461191+00:00",
+      "updated_at": "2025-09-14T12:32:34.461191+00:00"
+    },
+    {
+      "username": "testuser_vxhomhxq",
+      "email": "testuser_vxhomhxq@example.com",
+      "password_hash": "scrypt:32768:8:1$TyBD0ot3YXJYxELy$b03055695fac84250cc8c10fd0a34de48660cf3704d7b33b7b0138bb95304ecc25b70a4e0c02966780c7b7380d46cc2e8ccf290aaebd9c23d0d41f48ba2d3607",
+      "is_active": true,
+      "profile": {},
+      "id": 19,
+      "created_at": "2025-09-14T12:37:58.248137+00:00",
+      "updated_at": "2025-09-14T12:37:58.248137+00:00"
+    },
+    {
+      "username": "testuser_mvcdjsfh",
+      "email": "testuser_mvcdjsfh@example.com",
+      "password_hash": "scrypt:32768:8:1$YxeHm4b79g76FOYb$1782a4c8b07f805989260c503d167ec2eef532800e6cd4d9745c0c1d22ac12853910772c5bb7dc489dc8b3a7253aab05c844dc396e12a486dc593933acf71170",
+      "is_active": true,
+      "profile": {},
+      "id": 20,
+      "created_at": "2025-09-14T12:53:30.371293+00:00",
+      "updated_at": "2025-09-14T12:53:30.371293+00:00"
+    },
+    {
+      "username": "surmishra",
+      "email": "suryamishra59@gmail.com",
+      "password_hash": "scrypt:32768:8:1$RTcjSaPxxB2shCY8$b17000c01f71848cff140c235cdb84003ac36c35ca51e2fc656997fddc6ade70ef5cd83b1ea0fe33235d9e314ea786f496ba554a4760d23d7cfb73ddc579008c",
+      "is_active": true,
+      "profile": {
+        "first_name": "Surya",
+        "last_name": "Mishra",
+        "phone": "07747983422",
+        "address": "B503, RIDDHI SIDDHI HEIGHTS, Mhatoba Chowk , Wakad",
+        "date_of_birth": "1996-10-11",
+        "occupation": "SSE"
+      },
+      "id": 21,
+      "created_at": "2025-09-14T14:53:21.330551+00:00",
+      "updated_at": "2025-09-14T14:53:21.330551+00:00"
+    }
+  ],
+  "policies": [
+    {
+      "id": 1,
+      "policy_id": "POL001",
+      "customer_id": 1,
+      "customer_name": "John Doe",
+      "policy_type": "Auto",
+      "coverage_amount": 50000.0,
+      "premium": 1200.0,
+      "start_date": "2023-01-01",
+      "end_date": "2024-01-01",
+      "status": "Active",
+      "deductible": 500.0,
+      "vehicle_info": {
+        "make": "Toyota",
+        "model": "Camry",
+        "year": 2020,
+        "vin": "1HGBH41JXMN109186",
+        "license_plate": "ABC-1234"
+      },
+      "created_at": "2023-01-15T08:30:00Z",
+      "updated_at": "2023-01-15T08:30:00Z"
+    },
+    {
+      "id": 2,
+      "policy_id": "POL002",
+      "customer_id": 1,
+      "customer_name": "John Doe",
+      "policy_type": "Home",
+      "coverage_amount": 250000.0,
+      "premium": 2400.0,
+      "start_date": "2023-03-15",
+      "end_date": "2024-03-15",
+      "status": "Active",
+      "deductible": 1000.0,
+      "property_info": {
+        "address": "123 Main St, Anytown, ST 12345",
+        "property_type": "Single Family Home",
+        "square_footage": 2200,
+        "year_built": 1995,
+        "roof_type": "Shingle"
+      },
+      "created_at": "2023-03-15T14:20:00Z",
+      "updated_at": "2023-03-15T14:20:00Z"
+    },
+    {
+      "id": 3,
+      "policy_id": "POL003",
+      "customer_id": 2,
+      "customer_name": "Jane Smith",
+      "policy_type": "Life",
+      "coverage_amount": 100000.0,
+      "premium": 600.0,
+      "start_date": "2022-06-01",
+      "end_date": "2025-06-01",
+      "status": "Active",
+      "beneficiaries": [
+        {
+          "name": "Robert Smith",
+          "relationship": "Spouse",
+          "percentage": 100
+        }
+      ],
+      "created_at": "2022-06-01T10:15:00Z",
+      "updated_at": "2023-06-01T10:15:00Z"
+    },
+    {
+      "id": 4,
+      "policy_id": "POL004",
+      "customer_id": 3,
+      "customer_name": "Bob Johnson",
+      "policy_type": "Auto",
+      "coverage_amount": 75000.0,
+      "premium": 1800.0,
+      "start_date": "2023-09-01",
+      "end_date": "2024-09-01",
+      "status": "Active",
+      "deductible": 750.0,
+      "vehicle_info": {
+        "make": "Ford",
+        "model": "F-150",
+        "year": 2019,
+        "vin": "1FTFW1ET5KFA10312",
+        "license_plate": "XYZ-5678"
+      },
+      "created_at": "2023-09-01T11:45:00Z",
+      "updated_at": "2023-09-01T11:45:00Z"
+    },
+    {
+      "id": 5,
+      "policy_id": "POL005",
+      "customer_id": 4,
+      "customer_name": "Alice Brown",
+      "policy_type": "Health",
+      "coverage_amount": 10000.0,
+      "premium": 3600.0,
+      "start_date": "2023-04-01",
+      "end_date": "2024-04-01",
+      "status": "Active",
+      "deductible": 2000.0,
+      "network": "Premium Plus Network",
+      "created_at": "2023-04-01T13:30:00Z",
+      "updated_at": "2023-04-01T13:30:00Z"
+    },
+    {
+      "id": 6,
+      "policy_id": "POL006",
+      "customer_id": 5,
+      "customer_name": "Charlie Wilson",
+      "policy_type": "Renters",
+      "coverage_amount": 25000.0,
+      "premium": 300.0,
+      "start_date": "2023-05-15",
+      "end_date": "2024-05-15",
+      "status": "Active",
+      "deductible": 500.0,
+      "property_info": {
+        "address": "654 Maple Ln, Apt 2B, Lakewood, ST 56789",
+        "property_type": "Apartment",
+        "square_footage": 800
+      },
+      "created_at": "2023-05-15T16:00:00Z",
+      "updated_at": "2023-05-15T16:00:00Z"
+    },
+    {
+      "id": 7,
+      "policy_id": "POL007",
+      "customer_id": 2,
+      "customer_name": "Jane Smith",
+      "policy_type": "Auto",
+      "coverage_amount": 60000.0,
+      "premium": 1400.0,
+      "start_date": "2023-07-01",
+      "end_date": "2024-07-01",
+      "status": "Active",
+      "deductible": 600.0,
+      "vehicle_info": {
+        "make": "Honda",
+        "model": "Civic",
+        "year": 2021,
+        "vin": "2HGFC2F59MH123456",
+        "license_plate": "DEF-9876"
+      },
+      "created_at": "2023-07-01T09:20:00Z",
+      "updated_at": "2023-07-01T09:20:00Z"
+    },
+    {
+      "id": 8,
+      "policy_id": "POL008",
+      "customer_id": 3,
+      "customer_name": "Bob Johnson",
+      "policy_type": "Home",
+      "coverage_amount": 180000.0,
+      "premium": 1800.0,
+      "start_date": "2023-08-01",
+      "end_date": "2024-08-01",
+      "status": "Active",
+      "deductible": 1200.0,
+      "property_info": {
+        "address": "789 Pine St, Riverside, ST 34567",
+        "property_type": "Single Family Home",
+        "square_footage": 1800,
+        "year_built": 1988,
+        "roof_type": "Metal"
+      },
+      "created_at": "2023-08-01T14:10:00Z",
+      "updated_at": "2023-08-01T14:10:00Z"
+    }
+  ],
+  "claims": [
+    {
+      "id": 1,
+      "claim_id": "CLM001",
+      "policy_id": "POL001",
+      "customer_id": 1,
+      "claim_type": "Collision",
+      "description": "Minor fender bender at intersection. Rear bumper damage.",
+      "amount_claimed": 2500.0,
+      "amount_approved": 2200.0,
+      "status": "Approved",
+      "date_filed": "2023-08-15T14:30:00Z",
+      "date_processed": "2023-08-22T10:15:00Z",
+      "adjuster": "Sarah Martinez",
+      "incident_details": {
+        "date_of_incident": "2023-08-10T17:45:00Z",
+        "location": "Main St & Oak Ave intersection",
+        "weather_conditions": "Clear",
+        "police_report": "PR-2023-081001",
+        "witnesses": [
+          "Emily Davis",
+          "Michael Chen"
+        ]
+      },
+      "created_at": "2023-08-15T14:30:00Z",
+      "updated_at": "2023-08-22T10:15:00Z"
+    },
+    {
+      "id": 2,
+      "claim_id": "CLM002",
+      "policy_id": "POL002",
+      "customer_id": 1,
+      "claim_type": "Water Damage",
+      "description": "Basement flooding due to burst pipe. Damaged flooring and furniture.",
+      "amount_claimed": 15000.0,
+      "amount_approved": null,
+      "status": "Pending",
+      "date_filed": "2023-11-10T09:20:00Z",
+      "date_processed": null,
+      "adjuster": "David Kim",
+      "incident_details": {
+        "date_of_incident": "2023-11-08T02:15:00Z",
+        "location": "Basement",
+        "cause": "Burst pipe",
+        "affected_areas": [
+          "Basement flooring",
+          "Furniture",
+          "Personal belongings"
+        ]
+      },
+      "created_at": "2023-11-10T09:20:00Z",
+      "updated_at": "2023-11-12T14:45:00Z"
+    },
+    {
+      "id": 3,
+      "claim_id": "CLM003",
+      "policy_id": "POL004",
+      "customer_id": 3,
+      "claim_type": "Theft",
+      "description": "Vehicle stolen from parking lot. Police report filed.",
+      "amount_claimed": 45000.0,
+      "amount_approved": 42000.0,
+      "status": "Paid",
+      "date_filed": "2023-07-03T16:45:00Z",
+      "date_processed": "2023-07-15T11:30:00Z",
+      "adjuster": "Lisa Thompson",
+      "incident_details": {
+        "date_of_incident": "2023-07-01T22:30:00Z",
+        "location": "Riverside Mall parking lot",
+        "police_report": "PR-2023-070102",
+        "recovery_attempts": "Vehicle not recovered"
+      },
+      "created_at": "2023-07-03T16:45:00Z",
+      "updated_at": "2023-07-15T11:30:00Z"
+    },
+    {
+      "id": 4,
+      "claim_id": "CLM004",
+      "policy_id": "POL005",
+      "customer_id": 4,
+      "claim_type": "Medical",
+      "description": "Emergency room visit for broken arm. X-rays and treatment.",
+      "amount_claimed": 3500.0,
+      "amount_approved": 3200.0,
+      "status": "Paid",
+      "date_filed": "2023-09-20T11:15:00Z",
+      "date_processed": "2023-09-25T14:20:00Z",
+      "adjuster": "Robert Zhang",
+      "incident_details": {
+        "date_of_incident": "2023-09-18T19:30:00Z",
+        "location": "St. Mary's Hospital ER",
+        "treatment_received": [
+          "X-rays",
+          "Cast application",
+          "Pain medication"
+        ],
+        "provider": "Dr. Jennifer Adams"
+      },
+      "created_at": "2023-09-20T11:15:00Z",
+      "updated_at": "2023-09-25T14:20:00Z"
+    },
+    {
+      "id": 5,
+      "claim_id": "CLM005",
+      "policy_id": "POL003",
+      "customer_id": 2,
+      "claim_type": "Disability",
+      "description": "Temporary disability claim due to work-related injury.",
+      "amount_claimed": 5000.0,
+      "amount_approved": null,
+      "status": "Under Review",
+      "date_filed": "2023-10-05T13:40:00Z",
+      "date_processed": null,
+      "adjuster": "Amanda Rodriguez",
+      "incident_details": {
+        "date_of_incident": "2023-09-28T10:00:00Z",
+        "location": "Workplace",
+        "cause": "Slip and fall",
+        "medical_documentation": "Dr. Williams assessment pending"
+      },
+      "created_at": "2023-10-05T13:40:00Z",
+      "updated_at": "2023-10-08T16:25:00Z"
+    },
+    {
+      "id": 6,
+      "claim_id": "CLM006",
+      "policy_id": "POL007",
+      "customer_id": 2,
+      "claim_type": "Comprehensive",
+      "description": "Windshield damage from hail storm.",
+      "amount_claimed": 800.0,
+      "amount_approved": 750.0,
+      "status": "Approved",
+      "date_filed": "2023-12-01T08:30:00Z",
+      "date_processed": "2023-12-03T15:45:00Z",
+      "adjuster": "Kevin Liu",
+      "incident_details": {
+        "date_of_incident": "2023-11-28T16:20:00Z",
+        "location": "Downtown parking lot",
+        "weather_conditions": "Severe hailstorm",
+        "damage_type": "Windshield crack"
+      },
+      "created_at": "2023-12-01T08:30:00Z",
+      "updated_at": "2023-12-03T15:45:00Z"
+    },
+    {
+      "id": 7,
+      "claim_id": "CLM007",
+      "policy_id": "POL008",
+      "customer_id": 3,
+      "claim_type": "Fire Damage",
+      "description": "Kitchen fire caused smoke and heat damage to multiple rooms.",
+      "amount_claimed": 25000.0,
+      "amount_approved": null,
+      "status": "Investigating",
+      "date_filed": "2024-01-15T20:15:00Z",
+      "date_processed": null,
+      "adjuster": "Patricia Green",
+      "incident_details": {
+        "date_of_incident": "2024-01-12T18:30:00Z",
+        "location": "Kitchen",
+        "cause": "Cooking accident",
+        "fire_department_report": "FD-2024-011201",
+        "affected_areas": [
+          "Kitchen",
+          "Living room",
+          "Hallway"
+        ]
+      },
+      "created_at": "2024-01-15T20:15:00Z",
+      "updated_at": "2024-01-18T10:30:00Z"
+    },
+    {
+      "claim_id": "CLM2832",
+      "policy_id": "POL002",
+      "customer_id": 1,
+      "claim_type": "Fire",
+      "description": "Kitchen fire",
+      "amount_claimed": 5000.0,
+      "status": "Pending",
+      "incident_details": {
+        "date_of_incident": "2025-09-14T12:53:35.513418+00:00",
+        "submitted_via": "AI Assistant"
+      },
+      "date_filed": "2025-09-14T12:53:35.513418+00:00",
+      "id": 8,
+      "created_at": "2025-09-14T12:53:35.513418+00:00",
+      "updated_at": "2025-09-14T12:53:35.513418+00:00"
+    },
+    {
+      "claim_id": "CLM2310",
+      "policy_id": "POL002",
+      "customer_id": 1,
+      "claim_type": "Fire",
+      "description": "Kitchen fire from LangChain test",
+      "amount_claimed": 5000.0,
+      "status": "Pending",
+      "incident_details": {
+        "date_of_incident": "2025-09-14T12:55:25.454508+00:00",
+        "submitted_via": "AI Assistant"
+      },
+      "date_filed": "2025-09-14T12:55:25.454508+00:00",
+      "id": 9,
+      "created_at": "2025-09-14T12:55:25.454508+00:00",
+      "updated_at": "2025-09-14T12:55:25.454508+00:00"
+    },
+    {
+      "claim_id": "CLM6638",
+      "policy_id": "POL001",
+      "customer_id": 1,
+      "claim_type": "Collision",
+      "description": "Minor fender bender at intersection. Rear bumper damage.",
+      "amount_claimed": 2500.0,
+      "status": "Pending",
+      "incident_details": {
+        "date_of_incident": "2025-09-15T02:58:21.255773+00:00",
+        "submitted_via": "AI Assistant"
+      },
+      "date_filed": "2025-09-15T02:58:21.255773+00:00",
+      "id": 10,
+      "created_at": "2025-09-15T02:58:21.255773+00:00",
+      "updated_at": "2025-09-15T02:58:21.255773+00:00"
+    }
+  ],
+  "documents": [
+    {
+      "id": 1,
+      "filename": "policy_terms_auto.pdf",
+      "original_filename": "Auto_Insurance_Terms_2023.pdf",
+      "file_path": "/uploads/doc_001_auto_terms.pdf",
+      "content_hash": "sha256:a1b2c3d4e5f6789012345678901234567890abcdef",
+      "uploaded_by": 1,
+      "file_size": 245760,
+      "upload_date": "2023-01-15T09:00:00Z",
+      "document_type": "policy_terms",
+      "related_policy": "POL001",
+      "metadata": {
+        "pages": 12,
+        "language": "en",
+        "version": "2023.1"
+      }
+    },
+    {
+      "id": 2,
+      "filename": "claim_photos_clm001.pdf",
+      "original_filename": "Accident_Photos_CLM001.pdf",
+      "file_path": "/uploads/doc_002_claim_photos.pdf",
+      "content_hash": "sha256:b2c3d4e5f6789012345678901234567890abcdef1",
+      "uploaded_by": 1,
+      "file_size": 1048576,
+      "upload_date": "2023-08-15T15:30:00Z",
+      "document_type": "claim_evidence",
+      "related_claim": "CLM001",
+      "metadata": {
+        "pages": 8,
+        "photo_count": 15,
+        "incident_date": "2023-08-10"
+      }
+    },
+    {
+      "id": 3,
+      "filename": "medical_report_clm004.pdf",
+      "original_filename": "Emergency_Room_Report_Sept_2023.pdf",
+      "file_path": "/uploads/doc_003_medical_report.pdf",
+      "content_hash": "sha256:c3d4e5f6789012345678901234567890abcdef12",
+      "uploaded_by": 4,
+      "file_size": 327680,
+      "upload_date": "2023-09-20T12:00:00Z",
+      "document_type": "medical_report",
+      "related_claim": "CLM004",
+      "metadata": {
+        "pages": 5,
+        "provider": "St. Mary's Hospital",
+        "diagnosis": "Closed fracture of radius"
+      }
+    },
+    {
+      "id": 4,
+      "filename": "police_report_clm003.pdf",
+      "original_filename": "Police_Report_PR-2023-070102.pdf",
+      "file_path": "/uploads/doc_004_police_report.pdf",
+      "content_hash": "sha256:d4e5f6789012345678901234567890abcdef123",
+      "uploaded_by": 3,
+      "file_size": 163840,
+      "upload_date": "2023-07-04T08:45:00Z",
+      "document_type": "police_report",
+      "related_claim": "CLM003",
+      "metadata": {
+        "pages": 3,
+        "report_number": "PR-2023-070102",
+        "officer": "Detective Johnson"
+      }
+    },
+    {
+      "id": 5,
+      "filename": "home_inspection_pol008.pdf",
+      "original_filename": "Home_Inspection_Report_789_Pine_St.pdf",
+      "file_path": "/uploads/doc_005_home_inspection.pdf",
+      "content_hash": "sha256:e5f6789012345678901234567890abcdef1234",
+      "uploaded_by": 3,
+      "file_size": 524288,
+      "upload_date": "2023-07-25T14:20:00Z",
+      "document_type": "inspection_report",
+      "related_policy": "POL008",
+      "metadata": {
+        "pages": 15,
+        "inspector": "HomeGuard Inspections",
+        "inspection_date": "2023-07-20"
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "user_id": 21,
+      "session_token": "W-NrTVdGcegqZraaIUynVCRELi6wTs2ud4HEHSMRuyU",
+      "expires_at": "2025-09-15T11:23:33.767811+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T03:42:53.249219+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 20,
+      "created_at": "2025-09-15T03:23:33.774811+00:00",
+      "updated_at": "2025-09-15T05:32:35.562740+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "N2jMWnlqdmdSWHtn9igG3sKrF-fuM0enaxT7ZZwBINc",
+      "expires_at": "2025-09-15T12:32:46.788834+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T04:59:09.929064+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 21,
+      "created_at": "2025-09-15T04:32:46.788834+00:00",
+      "updated_at": "2025-09-15T05:32:37.260274+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "gHGmiKTLkkrpWRV8Pg4Z7YlTFNOK9quOdK-LfVM1138",
+      "expires_at": "2025-09-15T13:00:59.540050+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:01:04.571355+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 22,
+      "created_at": "2025-09-15T05:00:59.540050+00:00",
+      "updated_at": "2025-09-15T05:32:33.656188+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "Ocz805FEXLIUXR1rtSkl1zfUqIWItNdgKgf9mBRyNRM",
+      "expires_at": "2025-09-15T13:26:03.578851+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:26:10.008952+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 23,
+      "created_at": "2025-09-15T05:26:03.578851+00:00",
+      "updated_at": "2025-09-15T05:32:31.815359+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "kwAHET1xTI9H7a17ZPQxc66-7IxP-67fLQOMtGAI83U",
+      "expires_at": "2025-09-15T13:32:38.316006+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:34:58.210377+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 24,
+      "created_at": "2025-09-15T05:32:38.316006+00:00",
+      "updated_at": "2025-09-15T05:50:52.794833+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "KULzacTH7BPFr6eFCLFkOUx4rOlTK3RUCoA1HhmARHk",
+      "expires_at": "2025-09-15T13:34:48.100446+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:34:48.100446+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 25,
+      "created_at": "2025-09-15T05:34:48.100446+00:00",
+      "updated_at": "2025-09-15T05:51:27.772369+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "Rilp6gFvti_-UuMZHXcm7X_GV3lNe-C8SG_3jLX6Tsk",
+      "expires_at": "2025-09-15T13:51:27.772369+00:00",
+      "is_active": true,
+      "last_activity": "2025-09-15T05:53:01.254384+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 26,
+      "created_at": "2025-09-15T05:51:27.789375+00:00",
+      "updated_at": "2025-09-15T05:53:01.254384+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "AR2BCrvxSmoknQhUM1EtdTQXAl8bMOLJODAsqwBkrF4",
+      "expires_at": "2025-09-15T13:53:15.430125+00:00",
+      "is_active": true,
+      "last_activity": "2025-09-15T05:54:26.868037+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 27,
+      "created_at": "2025-09-15T05:53:15.430125+00:00",
+      "updated_at": "2025-09-15T05:54:26.868037+00:00"
+    }
+  ],
+  "conversation_history": [
+    {
+      "id": 1,
+      "session_id": 1,
+      "question": "What policies do I have?",
+      "answer": "{\"response\": \"You have 2 active policies: POL001 (Auto Insurance) and POL002 (Home Insurance)\"}",
+      "timestamp": "2023-12-01T10:35:00Z",
+      "response_time_ms": 1250
+    },
+    {
+      "id": 2,
+      "session_id": 1,
+      "question": "Tell me about my auto policy",
+      "answer": "{\"response\": \"Your auto policy POL001 covers your 2020 Toyota Camry with $50,000 coverage and a $500 deductible. Premium is $1,200 annually.\"}",
+      "timestamp": "2023-12-01T10:37:00Z",
+      "response_time_ms": 890
+    },
+    {
+      "id": 3,
+      "session_id": 1,
+      "question": "What's the status of my recent claim?",
+      "answer": "{\"response\": \"Your claim CLM001 for collision damage has been approved for $2,200 and processed on August 22, 2023.\"}",
+      "timestamp": "2023-12-01T10:40:00Z",
+      "response_time_ms": 1540
+    },
+    {
+      "id": 4,
+      "session_id": 2,
+      "question": "How do I file a new claim?",
+      "answer": "{\"response\": \"To file a new claim, provide: policy ID, incident description, date of incident, and estimated damage amount. I can help you submit it now.\"}",
+      "timestamp": "2023-12-02T09:20:00Z",
+      "response_time_ms": 670
+    },
+    {
+      "id": 5,
+      "session_id": 2,
+      "question": "File claim for windshield damage on POL007",
+      "answer": "{\"response\": \"Claim CLM006 has been successfully submitted for your windshield damage on policy POL007. You should receive confirmation within 24 hours.\"}",
+      "timestamp": "2023-12-02T09:25:00Z",
+      "response_time_ms": 2100
+    },
+    {
+      "id": 6,
+      "session_id": 3,
+      "question": "What documents do I need for my home insurance claim?",
+      "answer": "{\"response\": \"For your water damage claim, please provide: photos of damage, repair estimates, proof of ownership for damaged items, and any plumber reports.\"}",
+      "timestamp": "2023-12-03T14:25:00Z",
+      "response_time_ms": 950
+    },
+    {
+      "session_id": 4,
+      "question": "What policies does customer 456 have?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T11:23:54.405402+00:00",
+      "response_time_ms": 11221,
+      "id": 7,
+      "created_at": "2025-09-14T11:23:54.405402+00:00",
+      "updated_at": "2025-09-14T11:23:54.405402+00:00"
+    },
+    {
+      "session_id": 5,
+      "question": "What policies does customer 456 have?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T11:30:55.677833+00:00",
+      "response_time_ms": 11349,
+      "id": 8,
+      "created_at": "2025-09-14T11:30:55.677833+00:00",
+      "updated_at": "2025-09-14T11:30:55.677833+00:00"
+    },
+    {
+      "session_id": 6,
+      "question": "What policies does customer 456 have?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T11:35:54.313957+00:00",
+      "response_time_ms": 3962,
+      "id": 9,
+      "created_at": "2025-09-14T11:35:54.313957+00:00",
+      "updated_at": "2025-09-14T11:35:54.313957+00:00"
+    },
+    {
+      "session_id": 10,
+      "question": "What policies does customer 456 have?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T11:57:00.220697+00:00",
+      "response_time_ms": 4066,
+      "id": 10,
+      "created_at": "2025-09-14T11:57:00.220697+00:00",
+      "updated_at": "2025-09-14T11:57:00.220697+00:00"
+    },
+    {
+      "session_id": 11,
+      "question": "What policies does customer 1 have?",
+      "answer": "{\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}",
+      "timestamp": "2025-09-14T11:58:16.814169+00:00",
+      "response_time_ms": 2960,
+      "id": 11,
+      "created_at": "2025-09-14T11:58:16.814169+00:00",
+      "updated_at": "2025-09-14T11:58:16.814169+00:00"
+    },
+    {
+      "session_id": 12,
+      "question": "What policies does customer 1 have?",
+      "answer": "{\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}",
+      "timestamp": "2025-09-14T12:02:47.323631+00:00",
+      "response_time_ms": 2883,
+      "id": 12,
+      "created_at": "2025-09-14T12:02:47.323631+00:00",
+      "updated_at": "2025-09-14T12:02:47.323631+00:00"
+    },
+    {
+      "session_id": 12,
+      "question": "Show me policy information for POL001",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:02:57.569970+00:00",
+      "response_time_ms": 10231,
+      "id": 13,
+      "created_at": "2025-09-14T12:02:57.569970+00:00",
+      "updated_at": "2025-09-14T12:02:57.569970+00:00"
+    },
+    {
+      "session_id": 12,
+      "question": "What is the status of claim CLM001?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:03:41.340304+00:00",
+      "response_time_ms": 32367,
+      "id": 14,
+      "created_at": "2025-09-14T12:03:41.340304+00:00",
+      "updated_at": "2025-09-14T12:03:41.340304+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "What policies does customer 1 have?",
+      "answer": "{\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}",
+      "timestamp": "2025-09-14T12:06:20.550496+00:00",
+      "response_time_ms": 2876,
+      "id": 15,
+      "created_at": "2025-09-14T12:06:20.550496+00:00",
+      "updated_at": "2025-09-14T12:06:20.550496+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "Show me policy information for POL001",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:06:24.633453+00:00",
+      "response_time_ms": 4052,
+      "id": 16,
+      "created_at": "2025-09-14T12:06:24.633453+00:00",
+      "updated_at": "2025-09-14T12:06:24.633453+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "What policies does customer 2 have?",
+      "answer": "{\"response\": \"The customer has two active policies: a Life policy with a coverage amount of $100,000 and a premium of $600, and an Auto policy with a coverage amount of $60,000 and a premium of $1,400.\"}",
+      "timestamp": "2025-09-14T12:06:45.588683+00:00",
+      "response_time_ms": 20928,
+      "id": 17,
+      "created_at": "2025-09-14T12:06:45.588683+00:00",
+      "updated_at": "2025-09-14T12:06:45.588683+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "Show me policy information for POL003",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:07:26.246080+00:00",
+      "response_time_ms": 40629,
+      "id": 18,
+      "created_at": "2025-09-14T12:07:26.246080+00:00",
+      "updated_at": "2025-09-14T12:07:26.246080+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "What is the status of claim CLM001?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:07:59.013405+00:00",
+      "response_time_ms": 32755,
+      "id": 19,
+      "created_at": "2025-09-14T12:07:59.013405+00:00",
+      "updated_at": "2025-09-14T12:07:59.013405+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "Show me all claims for customer 1",
+      "answer": "{\"response\": \"The customer has 2 claims, with a total amount claimed of $17,500 and a total amount approved of $2,200. The claims are broken down by status as follows: 1 claim is pending and 1 claim is approved. The claims are listed below:\\n\\n- Claim ID: CLM002, Policy ID: POL002, Claim Type: Water Damage, Description: Basement flooding due to burst pipe. Damaged flooring and furniture., Amount Claimed: $15,000, Amount Approved: None, Status: Pending, Date Filed: 2023-11-10T09:20:00Z, Date Processed: None, Adjuster: David Kim, Date of Incident: 2023-11-08T02:15:00Z\\n- Claim ID: CLM001, Policy ID: POL001, Claim Type: Collision, Description: Minor fender bender at intersection. Rear bumper damage., Amount Claimed: $2,500, Amount Approved: $2,200, Status: Approved, Date Filed: 2023-08-15T14:30:00Z, Date Processed: 2023-08-22T10:15:00Z, Adjuster: Sarah Martinez, Date of Incident: 2023-08-10T17:45:00Z\"}",
+      "timestamp": "2025-09-14T12:08:31.570624+00:00",
+      "response_time_ms": 32540,
+      "id": 20,
+      "created_at": "2025-09-14T12:08:31.571634+00:00",
+      "updated_at": "2025-09-14T12:08:31.571634+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "What is the status of claim CLM002?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T12:09:04.873234+00:00",
+      "response_time_ms": 33288,
+      "id": 21,
+      "created_at": "2025-09-14T12:09:04.873234+00:00",
+      "updated_at": "2025-09-14T12:09:04.873234+00:00"
+    },
+    {
+      "session_id": 13,
+      "question": "Show me all claims for customer 3",
+      "answer": "{\"response\": \"The customer has 2 claims, with a total amount claimed of $70,000 and a total amount approved of $42,000. The claims are for a fire damage incident and a theft incident, with one claim still investigating and the other paid.\"}",
+      "timestamp": "2025-09-14T12:09:38.428245+00:00",
+      "response_time_ms": 33537,
+      "id": 22,
+      "created_at": "2025-09-14T12:09:38.428245+00:00",
+      "updated_at": "2025-09-14T12:09:38.428245+00:00"
+    },
+    {
+      "session_id": 15,
+      "question": "What policies does customer 1 have?",
+      "answer": "{\"response\": \"Customer 1 has two active policies, one for Auto and one for Home.\"}",
+      "timestamp": "2025-09-14T12:29:42.449835+00:00",
+      "response_time_ms": 4002,
+      "id": 23,
+      "created_at": "2025-09-14T12:29:42.449835+00:00",
+      "updated_at": "2025-09-14T12:29:42.449835+00:00"
+    },
+    {
+      "session_id": 15,
+      "question": "Show me policy information for POL001",
+      "answer": "{\"response\": \"{\\n  \\\"customer_id\\\": 1,\\n  \\\"customer_name\\\": \\\"John Doe\\\",\\n  \\\"total_policies\\\": 2,\\n  \\\"policies\\\": [\\n    {\\n      \\\"policy_id\\\": \\\"POL001\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Auto\\\",\\n      \\\"coverage_amount\\\": 50000.0,\\n      \\\"premium\\\": 1200.0,\\n      \\\"start_date\\\": \\\"2023-01-01\\\",\\n      \\\"end_date\\\": \\\"2024-01-01\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 500.0,\\n      \\\"vehicle_info\\\": {\\n        \\\"make\\\": \\\"Toyota\\\",\\n        \\\"model\\\": \\\"Camry\\\",\\n        \\\"year\\\": 2020,\\n        \\\"vin\\\": \\\"1HGBH41JXMN109186\\\",\\n        \\\"license_plate\\\": \\\"ABC-1234\\\"\\n      }\\n    },\\n    {\\n      \\\"policy_id\\\": \\\"POL002\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Home\\\",\\n      \\\"coverage_amount\\\": 250000.0,\\n      \\\"premium\\\": 2400.0,\\n      \\\"start_date\\\": \\\"2023-03-15\\\",\\n      \\\"end_date\\\": \\\"2024-03-15\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 1000.0,\\n      \\\"property_info\\\": {\\n        \\\"address\\\": \\\"123 Main St, Anytown, ST 12345\\\",\\n        \\\"property_type\\\": \\\"Single Family Home\\\",\\n        \\\"square_footage\\\": 2200,\\n        \\\"year_built\\\": 1995,\\n        \\\"roof_type\\\": \\\"Shingle\\\"\\n      }\\n    }\\n  ]\\n}\"}",
+      "timestamp": "2025-09-14T12:30:20.103238+00:00",
+      "response_time_ms": 37635,
+      "id": 24,
+      "created_at": "2025-09-14T12:30:20.103238+00:00",
+      "updated_at": "2025-09-14T12:30:20.103238+00:00"
+    },
+    {
+      "session_id": 15,
+      "question": "What policies does customer 2 have?",
+      "answer": "{\"response\": \"Customer 2 has two active policies: POL003 (Life Insurance) and POL007 (Auto Insurance).\"}",
+      "timestamp": "2025-09-14T12:31:01.845089+00:00",
+      "response_time_ms": 41724,
+      "id": 25,
+      "created_at": "2025-09-14T12:31:01.845089+00:00",
+      "updated_at": "2025-09-14T12:31:01.845089+00:00"
+    },
+    {
+      "session_id": 18,
+      "question": "I need to file a claim for policy POL002, customer 1. It's a fire damage claim for $5000 due to a kitchen fire.",
+      "answer": "{\"response\": \"The claim status is currently pending, and the initial assessment is in progress.\"}",
+      "timestamp": "2025-09-14T12:53:36.672610+00:00",
+      "response_time_ms": 6126,
+      "id": 26,
+      "created_at": "2025-09-14T12:53:36.672610+00:00",
+      "updated_at": "2025-09-14T12:53:36.672610+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T16:28:40.879594+00:00",
+      "response_time_ms": 9045,
+      "id": 27,
+      "created_at": "2025-09-14T16:28:40.879594+00:00",
+      "updated_at": "2025-09-14T16:28:40.879594+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:40:00.130118+00:00",
+      "response_time_ms": 4567,
+      "id": 28,
+      "created_at": "2025-09-14T16:40:00.130118+00:00",
+      "updated_at": "2025-09-14T16:40:00.130118+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:41:34.389536+00:00",
+      "response_time_ms": 3513,
+      "id": 29,
+      "created_at": "2025-09-14T16:41:34.390525+00:00",
+      "updated_at": "2025-09-14T16:41:34.390525+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "hi again",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:42:03.103605+00:00",
+      "response_time_ms": 3401,
+      "id": 30,
+      "created_at": "2025-09-14T16:42:03.103605+00:00",
+      "updated_at": "2025-09-14T16:42:03.103605+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:51:20.850198+00:00",
+      "response_time_ms": 3476,
+      "id": 31,
+      "created_at": "2025-09-14T16:51:20.850198+00:00",
+      "updated_at": "2025-09-14T16:51:20.850198+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Heysdsds",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:54:10.957799+00:00",
+      "response_time_ms": 3334,
+      "id": 32,
+      "created_at": "2025-09-14T16:54:10.957799+00:00",
+      "updated_at": "2025-09-14T16:54:10.957799+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "ad",
+      "answer": "{\"response\": \"I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information, and I'll be happy to help!\"}",
+      "timestamp": "2025-09-14T16:55:30.132948+00:00",
+      "response_time_ms": 3644,
+      "id": 33,
+      "created_at": "2025-09-14T16:55:30.132948+00:00",
+      "updated_at": "2025-09-14T16:55:30.132948+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Help me file a claim. What do I need to provide",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T02:58:22.256900+00:00",
+      "response_time_ms": 8772,
+      "id": 34,
+      "created_at": "2025-09-15T02:58:22.256900+00:00",
+      "updated_at": "2025-09-15T02:58:22.256900+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T03:00:24.069151+00:00",
+      "response_time_ms": 2668,
+      "id": 35,
+      "created_at": "2025-09-15T03:00:24.069151+00:00",
+      "updated_at": "2025-09-15T03:00:24.069151+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T03:23:52.787104+00:00",
+      "response_time_ms": 5535,
+      "id": 36,
+      "created_at": "2025-09-15T03:23:52.787104+00:00",
+      "updated_at": "2025-09-15T03:23:52.787104+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T03:24:11.579218+00:00",
+      "response_time_ms": 4135,
+      "id": 37,
+      "created_at": "2025-09-15T03:24:11.579218+00:00",
+      "updated_at": "2025-09-15T03:24:11.579218+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T03:42:57.352008+00:00",
+      "response_time_ms": 9717,
+      "id": 38,
+      "created_at": "2025-09-15T03:42:57.352008+00:00",
+      "updated_at": "2025-09-15T03:42:57.352008+00:00"
+    },
+    {
+      "session_id": 21,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T04:59:14.357716+00:00",
+      "response_time_ms": 7526,
+      "id": 39,
+      "created_at": "2025-09-15T04:59:14.357716+00:00",
+      "updated_at": "2025-09-15T04:59:14.357716+00:00"
+    },
+    {
+      "session_id": 22,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:01:06.425383+00:00",
+      "response_time_ms": 4704,
+      "id": 40,
+      "created_at": "2025-09-15T05:01:06.425383+00:00",
+      "updated_at": "2025-09-15T05:01:06.425383+00:00"
+    },
+    {
+      "session_id": 23,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:26:13.243192+00:00",
+      "response_time_ms": 7815,
+      "id": 41,
+      "created_at": "2025-09-15T05:26:13.243192+00:00",
+      "updated_at": "2025-09-15T05:26:13.243192+00:00"
+    },
+    {
+      "session_id": 24,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}",
+      "timestamp": "2025-09-15T05:32:49.479558+00:00",
+      "response_time_ms": 4798,
+      "id": 42,
+      "created_at": "2025-09-15T05:32:49.479558+00:00",
+      "updated_at": "2025-09-15T05:32:49.479558+00:00"
+    },
+    {
+      "session_id": 24,
+      "question": "Hello. How are you!",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T05:34:58.232624+00:00",
+      "response_time_ms": 3178,
+      "id": 43,
+      "created_at": "2025-09-15T05:34:58.232624+00:00",
+      "updated_at": "2025-09-15T05:34:58.232624+00:00"
+    },
+    {
+      "session_id": 26,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T05:52:19.261413+00:00",
+      "response_time_ms": 5054,
+      "id": 44,
+      "created_at": "2025-09-15T05:52:19.261413+00:00",
+      "updated_at": "2025-09-15T05:52:19.261413+00:00"
+    },
+    {
+      "session_id": 26,
+      "question": "Show me my policies",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:53:05.894537+00:00",
+      "response_time_ms": 8207,
+      "id": 45,
+      "created_at": "2025-09-15T05:53:05.894537+00:00",
+      "updated_at": "2025-09-15T05:53:05.894537+00:00"
+    },
+    {
+      "session_id": 27,
+      "question": "Show me policies for customer ID 1",
+      "answer": "{\"response\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}",
+      "timestamp": "2025-09-15T05:53:53.675948+00:00",
+      "response_time_ms": 29964,
+      "id": 46,
+      "created_at": "2025-09-15T05:53:53.675948+00:00",
+      "updated_at": "2025-09-15T05:53:53.675948+00:00"
+    },
+    {
+      "session_id": 27,
+      "question": "Show me policy details for polciy ID POL001",
+      "answer": "{\"response\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}",
+      "timestamp": "2025-09-15T05:55:04.225039+00:00",
+      "response_time_ms": 38838,
+      "id": 47,
+      "created_at": "2025-09-15T05:55:04.225039+00:00",
+      "updated_at": "2025-09-15T05:55:04.225039+00:00"
+    }
+  ],
+  "llm_logs": [
+    {
+      "id": 1,
+      "session_id": 1,
+      "request_payload": "{\"input\": \"What policies do I have?\", \"user_id\": 1}",
+      "response_payload": "{\"output\": \"You have 2 active policies: POL001 (Auto Insurance) and POL002 (Home Insurance)\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 45,
+        "output_tokens": 28,
+        "total_tokens": 73
+      },
+      "cost": 0.0015,
+      "response_time_ms": 1250,
+      "timestamp": "2023-12-01T10:35:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "id": 2,
+      "session_id": 1,
+      "request_payload": "{\"input\": \"Tell me about my auto policy\", \"user_id\": 1}",
+      "response_payload": "{\"output\": \"Your auto policy POL001 covers your 2020 Toyota Camry with $50,000 coverage and a $500 deductible. Premium is $1,200 annually.\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 52,
+        "output_tokens": 35,
+        "total_tokens": 87
+      },
+      "cost": 0.0018,
+      "response_time_ms": 890,
+      "timestamp": "2023-12-01T10:37:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "id": 3,
+      "session_id": 1,
+      "request_payload": "{\"input\": \"What's the status of my recent claim?\", \"user_id\": 1}",
+      "response_payload": "{\"output\": \"Your claim CLM001 for collision damage has been approved for $2,200 and processed on August 22, 2023.\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 48,
+        "output_tokens": 31,
+        "total_tokens": 79
+      },
+      "cost": 0.0016,
+      "response_time_ms": 1540,
+      "timestamp": "2023-12-01T10:40:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "id": 4,
+      "session_id": 2,
+      "request_payload": "{\"input\": \"How do I file a new claim?\", \"user_id\": 2}",
+      "response_payload": "{\"output\": \"To file a new claim, provide: policy ID, incident description, date of incident, and estimated damage amount. I can help you submit it now.\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 41,
+        "output_tokens": 42,
+        "total_tokens": 83
+      },
+      "cost": 0.0017,
+      "response_time_ms": 670,
+      "timestamp": "2023-12-02T09:20:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "id": 5,
+      "session_id": 2,
+      "request_payload": "{\"input\": \"File claim for windshield damage on POL007\", \"user_id\": 2, \"tools_used\": [\"submit_claim\"]}",
+      "response_payload": "{\"output\": \"Claim CLM006 has been successfully submitted for your windshield damage on policy POL007. You should receive confirmation within 24 hours.\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 65,
+        "output_tokens": 38,
+        "total_tokens": 103
+      },
+      "cost": 0.0021,
+      "response_time_ms": 2100,
+      "timestamp": "2023-12-02T09:25:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "id": 6,
+      "session_id": 3,
+      "request_payload": "{\"input\": \"What documents do I need for my home insurance claim?\", \"user_id\": 1}",
+      "response_payload": "{\"output\": \"For your water damage claim, please provide: photos of damage, repair estimates, proof of ownership for damaged items, and any plumber reports.\", \"intermediate_steps\": [...]}",
+      "model_used": "mixtral-8x7b-32768",
+      "tokens_used": {
+        "input_tokens": 53,
+        "output_tokens": 36,
+        "total_tokens": 89
+      },
+      "cost": 0.0018,
+      "response_time_ms": 950,
+      "timestamp": "2023-12-03T14:25:00Z",
+      "success": true,
+      "error": null
+    },
+    {
+      "session_id": 4,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 6, \"timestamp\": \"2025-09-14T11:23:54.407400+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 456 have?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 9633, \"total_time_ms\": 11221}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 9633,
+      "timestamp": "2025-09-14T11:23:54.407400+00:00",
+      "success": true,
+      "error": null,
+      "id": 7,
+      "created_at": "2025-09-14T11:23:54.407400+00:00",
+      "updated_at": "2025-09-14T11:23:54.407400+00:00"
+    },
+    {
+      "session_id": 5,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 7, \"timestamp\": \"2025-09-14T11:30:55.680842+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 456 have?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 9489, \"total_time_ms\": 11349}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 9489,
+      "timestamp": "2025-09-14T11:30:55.680842+00:00",
+      "success": true,
+      "error": null,
+      "id": 8,
+      "created_at": "2025-09-14T11:30:55.680842+00:00",
+      "updated_at": "2025-09-14T11:30:55.680842+00:00"
+    },
+    {
+      "session_id": 6,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 8, \"timestamp\": \"2025-09-14T11:35:54.316956+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 456 have?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 2030, \"total_time_ms\": 3962}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 2030,
+      "timestamp": "2025-09-14T11:35:54.317951+00:00",
+      "success": true,
+      "error": null,
+      "id": 9,
+      "created_at": "2025-09-14T11:35:54.317951+00:00",
+      "updated_at": "2025-09-14T11:35:54.317951+00:00"
+    },
+    {
+      "session_id": 7,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 9, \"error_timestamp\": \"2025-09-14T11:37:59.642814+00:00\"}",
+      "response_payload": "{\"error\": \"1 validation error for get_policy_info\\ncustomer_id\\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 6206,
+      "timestamp": "2025-09-14T11:37:59.642814+00:00",
+      "success": false,
+      "error": "1 validation error for get_policy_info\ncustomer_id\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing",
+      "id": 10,
+      "created_at": "2025-09-14T11:37:59.642814+00:00",
+      "updated_at": "2025-09-14T11:37:59.642814+00:00"
+    },
+    {
+      "session_id": 8,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 10, \"error_timestamp\": \"2025-09-14T11:47:04.478791+00:00\"}",
+      "response_payload": "{\"error\": \"1 validation error for get_policy_info\\ncustomer_id\\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 3213,
+      "timestamp": "2025-09-14T11:47:04.478791+00:00",
+      "success": false,
+      "error": "1 validation error for get_policy_info\ncustomer_id\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing",
+      "id": 11,
+      "created_at": "2025-09-14T11:47:04.478791+00:00",
+      "updated_at": "2025-09-14T11:47:04.478791+00:00"
+    },
+    {
+      "session_id": 9,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 11, \"error_timestamp\": \"2025-09-14T11:50:53.434748+00:00\"}",
+      "response_payload": "{\"error\": \"1 validation error for get_policy_info\\ncustomer_id\\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 4402,
+      "timestamp": "2025-09-14T11:50:53.434748+00:00",
+      "success": false,
+      "error": "1 validation error for get_policy_info\ncustomer_id\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='customer_id=456', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.11/v/int_parsing",
+      "id": 12,
+      "created_at": "2025-09-14T11:50:53.434748+00:00",
+      "updated_at": "2025-09-14T11:50:53.434748+00:00"
+    },
+    {
+      "session_id": 10,
+      "request_payload": "{\"input\": \"What policies does customer 456 have?\", \"user_id\": 12, \"timestamp\": \"2025-09-14T11:57:00.223685+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 456 have?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 2156, \"total_time_ms\": 4066}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 2156,
+      "timestamp": "2025-09-14T11:57:00.223685+00:00",
+      "success": true,
+      "error": null,
+      "id": 13,
+      "created_at": "2025-09-14T11:57:00.223685+00:00",
+      "updated_at": "2025-09-14T11:57:00.223685+00:00"
+    },
+    {
+      "session_id": 11,
+      "request_payload": "{\"input\": \"What policies does customer 1 have?\", \"user_id\": 13, \"timestamp\": \"2025-09-14T11:58:16.817171+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 1 have?\", \"output\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"formatted_response\": {\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"agent_time_ms\": 1281, \"total_time_ms\": 2960}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 22.1
+      },
+      "cost": null,
+      "response_time_ms": 1281,
+      "timestamp": "2025-09-14T11:58:16.817171+00:00",
+      "success": true,
+      "error": null,
+      "id": 14,
+      "created_at": "2025-09-14T11:58:16.817171+00:00",
+      "updated_at": "2025-09-14T11:58:16.817171+00:00"
+    },
+    {
+      "session_id": 12,
+      "request_payload": "{\"input\": \"What policies does customer 1 have?\", \"user_id\": 14, \"timestamp\": \"2025-09-14T12:02:47.326643+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 1 have?\", \"output\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"formatted_response\": {\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"agent_time_ms\": 1278, \"total_time_ms\": 2883}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 22.1
+      },
+      "cost": null,
+      "response_time_ms": 1278,
+      "timestamp": "2025-09-14T12:02:47.326643+00:00",
+      "success": true,
+      "error": null,
+      "id": 15,
+      "created_at": "2025-09-14T12:02:47.326643+00:00",
+      "updated_at": "2025-09-14T12:02:47.326643+00:00"
+    },
+    {
+      "session_id": 12,
+      "request_payload": "{\"input\": \"Show me policy information for POL001\", \"user_id\": 14, \"timestamp\": \"2025-09-14T12:02:57.574392+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me policy information for POL001\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 8887, \"total_time_ms\": 10231}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 8887,
+      "timestamp": "2025-09-14T12:02:57.574392+00:00",
+      "success": true,
+      "error": null,
+      "id": 16,
+      "created_at": "2025-09-14T12:02:57.574392+00:00",
+      "updated_at": "2025-09-14T12:02:57.574392+00:00"
+    },
+    {
+      "session_id": 12,
+      "request_payload": "{\"input\": \"I need to file a claim for policy POL001, customer 1. It's a collision claim for $2000 due to a parking lot accident.\", \"user_id\": 14, \"error_timestamp\": \"2025-09-14T12:03:08.960896+00:00\"}",
+      "response_payload": "{\"error\": \"4 validation errors for submit_claim\\ncustomer_id\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\\\", amount_claimed=2000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\nclaim_type\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\\\", amount_claimed=2000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\ndescription\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\\\", amount_claimed=2000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\namount_claimed\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\\\", amount_claimed=2000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 11374,
+      "timestamp": "2025-09-14T12:03:08.961870+00:00",
+      "success": false,
+      "error": "4 validation errors for submit_claim\ncustomer_id\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\", amount_claimed=2000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclaim_type\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\", amount_claimed=2000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\ndescription\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\", amount_claimed=2000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\namount_claimed\n  Field required [type=missing, input_value={'policy_id': 'policy_id=...\", amount_claimed=2000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+      "id": 17,
+      "created_at": "2025-09-14T12:03:08.961870+00:00",
+      "updated_at": "2025-09-14T12:03:08.961870+00:00"
+    },
+    {
+      "session_id": 12,
+      "request_payload": "{\"input\": \"What is the status of claim CLM001?\", \"user_id\": 14, \"timestamp\": \"2025-09-14T12:03:41.343400+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What is the status of claim CLM001?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 30803, \"total_time_ms\": 32367}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 30803,
+      "timestamp": "2025-09-14T12:03:41.343400+00:00",
+      "success": true,
+      "error": null,
+      "id": 18,
+      "created_at": "2025-09-14T12:03:41.343400+00:00",
+      "updated_at": "2025-09-14T12:03:41.343400+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"What policies does customer 1 have?\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:06:20.557494+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 1 have?\", \"output\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"formatted_response\": {\"response\": \"The customer has two active policies: one for auto insurance (POL001) and one for home insurance (POL002).\"}, \"agent_time_ms\": 1208, \"total_time_ms\": 2876}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 22.1
+      },
+      "cost": null,
+      "response_time_ms": 1208,
+      "timestamp": "2025-09-14T12:06:20.557494+00:00",
+      "success": true,
+      "error": null,
+      "id": 19,
+      "created_at": "2025-09-14T12:06:20.558494+00:00",
+      "updated_at": "2025-09-14T12:06:20.558494+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"Show me policy information for POL001\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:06:24.637387+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me policy information for POL001\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 2637, \"total_time_ms\": 4052}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 2637,
+      "timestamp": "2025-09-14T12:06:24.637387+00:00",
+      "success": true,
+      "error": null,
+      "id": 20,
+      "created_at": "2025-09-14T12:06:24.637387+00:00",
+      "updated_at": "2025-09-14T12:06:24.637387+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"What policies does customer 2 have?\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:06:45.594820+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 2 have?\", \"output\": \"The customer has two active policies: a Life policy with a coverage amount of $100,000 and a premium of $600, and an Auto policy with a coverage amount of $60,000 and a premium of $1,400.\"}, \"formatted_response\": {\"response\": \"The customer has two active policies: a Life policy with a coverage amount of $100,000 and a premium of $600, and an Auto policy with a coverage amount of $60,000 and a premium of $1,400.\"}, \"agent_time_ms\": 19703, \"total_time_ms\": 20928}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 45.5
+      },
+      "cost": null,
+      "response_time_ms": 19703,
+      "timestamp": "2025-09-14T12:06:45.594820+00:00",
+      "success": true,
+      "error": null,
+      "id": 21,
+      "created_at": "2025-09-14T12:06:45.594820+00:00",
+      "updated_at": "2025-09-14T12:06:45.594820+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"Show me policy information for POL003\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:07:26.249081+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me policy information for POL003\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 39082, \"total_time_ms\": 40629}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 39082,
+      "timestamp": "2025-09-14T12:07:26.249081+00:00",
+      "success": true,
+      "error": null,
+      "id": 22,
+      "created_at": "2025-09-14T12:07:26.249081+00:00",
+      "updated_at": "2025-09-14T12:07:26.249081+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"What is the status of claim CLM001?\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:07:59.016405+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What is the status of claim CLM001?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 31484, \"total_time_ms\": 32755}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 31484,
+      "timestamp": "2025-09-14T12:07:59.016405+00:00",
+      "success": true,
+      "error": null,
+      "id": 23,
+      "created_at": "2025-09-14T12:07:59.016405+00:00",
+      "updated_at": "2025-09-14T12:07:59.016405+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"Show me all claims for customer 1\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:08:31.574652+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me all claims for customer 1\", \"output\": \"The customer has 2 claims, with a total amount claimed of $17,500 and a total amount approved of $2,200. The claims are broken down by status as follows: 1 claim is pending and 1 claim is approved. The claims are listed below:\\n\\n- Claim ID: CLM002, Policy ID: POL002, Claim Type: Water Damage, Description: Basement flooding due to burst pipe. Damaged flooring and furniture., Amount Claimed: $15,000, Amount Approved: None, Status: Pending, Date Filed: 2023-11-10T09:20:00Z, Date Processed: None, Adjuster: David Kim, Date of Incident: 2023-11-08T02:15:00Z\\n- Claim ID: CLM001, Policy ID: POL001, Claim Type: Collision, Description: Minor fender bender at intersection. Rear bumper damage., Amount Claimed: $2,500, Amount Approved: $2,200, Status: Approved, Date Filed: 2023-08-15T14:30:00Z, Date Processed: 2023-08-22T10:15:00Z, Adjuster: Sarah Martinez, Date of Incident: 2023-08-10T17:45:00Z\"}, \"formatted_response\": {\"response\": \"The customer has 2 claims, with a total amount claimed of $17,500 and a total amount approved of $2,200. The claims are broken down by status as follows: 1 claim is pending and 1 claim is approved. The claims are listed below:\\n\\n- Claim ID: CLM002, Policy ID: POL002, Claim Type: Water Damage, Description: Basement flooding due to burst pipe. Damaged flooring and furniture., Amount Claimed: $15,000, Amount Approved: None, Status: Pending, Date Filed: 2023-11-10T09:20:00Z, Date Processed: None, Adjuster: David Kim, Date of Incident: 2023-11-08T02:15:00Z\\n- Claim ID: CLM001, Policy ID: POL001, Claim Type: Collision, Description: Minor fender bender at intersection. Rear bumper damage., Amount Claimed: $2,500, Amount Approved: $2,200, Status: Approved, Date Filed: 2023-08-15T14:30:00Z, Date Processed: 2023-08-22T10:15:00Z, Adjuster: Sarah Martinez, Date of Incident: 2023-08-10T17:45:00Z\"}, \"agent_time_ms\": 30952, \"total_time_ms\": 32540}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 162.5
+      },
+      "cost": null,
+      "response_time_ms": 30952,
+      "timestamp": "2025-09-14T12:08:31.574652+00:00",
+      "success": true,
+      "error": null,
+      "id": 24,
+      "created_at": "2025-09-14T12:08:31.574652+00:00",
+      "updated_at": "2025-09-14T12:08:31.574652+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"What is the status of claim CLM002?\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:09:04.877193+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What is the status of claim CLM002?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 31970, \"total_time_ms\": 33288}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 31970,
+      "timestamp": "2025-09-14T12:09:04.877193+00:00",
+      "success": true,
+      "error": null,
+      "id": 25,
+      "created_at": "2025-09-14T12:09:04.877193+00:00",
+      "updated_at": "2025-09-14T12:09:04.877193+00:00"
+    },
+    {
+      "session_id": 13,
+      "request_payload": "{\"input\": \"Show me all claims for customer 3\", \"user_id\": 15, \"timestamp\": \"2025-09-14T12:09:38.432471+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me all claims for customer 3\", \"output\": \"The customer has 2 claims, with a total amount claimed of $70,000 and a total amount approved of $42,000. The claims are for a fire damage incident and a theft incident, with one claim still investigating and the other paid.\"}, \"formatted_response\": {\"response\": \"The customer has 2 claims, with a total amount claimed of $70,000 and a total amount approved of $42,000. The claims are for a fire damage incident and a theft incident, with one claim still investigating and the other paid.\"}, \"agent_time_ms\": 32093, \"total_time_ms\": 33537}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 52.0
+      },
+      "cost": null,
+      "response_time_ms": 32093,
+      "timestamp": "2025-09-14T12:09:38.432471+00:00",
+      "success": true,
+      "error": null,
+      "id": 26,
+      "created_at": "2025-09-14T12:09:38.432471+00:00",
+      "updated_at": "2025-09-14T12:09:38.432471+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"What policies does customer 1 have?\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:44.530308+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1843,
+      "timestamp": "2025-09-14T12:21:44.530308+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 27,
+      "created_at": "2025-09-14T12:21:44.530308+00:00",
+      "updated_at": "2025-09-14T12:21:44.530308+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"Show me policy information for POL001\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:45.992968+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1449,
+      "timestamp": "2025-09-14T12:21:45.992968+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 28,
+      "created_at": "2025-09-14T12:21:45.992968+00:00",
+      "updated_at": "2025-09-14T12:21:45.992968+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"What policies does customer 2 have?\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:47.624288+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1619,
+      "timestamp": "2025-09-14T12:21:47.624288+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 29,
+      "created_at": "2025-09-14T12:21:47.624288+00:00",
+      "updated_at": "2025-09-14T12:21:47.624288+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"Show me policy information for POL003\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:49.010725+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1373,
+      "timestamp": "2025-09-14T12:21:49.010725+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 30,
+      "created_at": "2025-09-14T12:21:49.010725+00:00",
+      "updated_at": "2025-09-14T12:21:49.010725+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"What is the status of claim CLM001?\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:50.230081+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1207,
+      "timestamp": "2025-09-14T12:21:50.230081+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 31,
+      "created_at": "2025-09-14T12:21:50.230081+00:00",
+      "updated_at": "2025-09-14T12:21:50.230081+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"Show me all claims for customer 1\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:51.520274+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1277,
+      "timestamp": "2025-09-14T12:21:51.520274+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 32,
+      "created_at": "2025-09-14T12:21:51.520274+00:00",
+      "updated_at": "2025-09-14T12:21:51.520274+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"What is the status of claim CLM002?\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:53.030477+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1493,
+      "timestamp": "2025-09-14T12:21:53.030477+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 33,
+      "created_at": "2025-09-14T12:21:53.030477+00:00",
+      "updated_at": "2025-09-14T12:21:53.030477+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"Show me all claims for customer 3\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:54.476998+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1432,
+      "timestamp": "2025-09-14T12:21:54.476998+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 34,
+      "created_at": "2025-09-14T12:21:54.476998+00:00",
+      "updated_at": "2025-09-14T12:21:54.476998+00:00"
+    },
+    {
+      "session_id": 14,
+      "request_payload": "{\"input\": \"Show me policy information for POL004\", \"user_id\": 16, \"error_timestamp\": \"2025-09-14T12:21:56.464730+00:00\"}",
+      "response_payload": "{\"error\": \"'Input to PromptTemplate is missing variables {\\\\'\\\\\\\\n  \\\"id\\\"\\\\'}.  Expected: [\\\\'\\\\\\\\n  \\\"id\\\"\\\\', \\\\'agent_scratchpad\\\\', \\\\'input\\\\'] Received: [\\\\'input\\\\', \\\\'intermediate_steps\\\\', \\\\'agent_scratchpad\\\\']\\\\nNote: if you intended {\\\\n  \\\"id\\\"} to be part of the string and not a variable, please escape it with double curly braces like: \\\\'{{\\\\n  \\\"id\\\"}}\\\\'.\\\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 1972,
+      "timestamp": "2025-09-14T12:21:56.464730+00:00",
+      "success": false,
+      "error": "'Input to PromptTemplate is missing variables {\\'\\\\n  \"id\"\\'}.  Expected: [\\'\\\\n  \"id\"\\', \\'agent_scratchpad\\', \\'input\\'] Received: [\\'input\\', \\'intermediate_steps\\', \\'agent_scratchpad\\']\\nNote: if you intended {\\n  \"id\"} to be part of the string and not a variable, please escape it with double curly braces like: \\'{{\\n  \"id\"}}\\'.\\nFor troubleshooting, visit: https://python.langchain.com/docs/troubleshooting/errors/INVALID_PROMPT_INPUT '",
+      "id": 35,
+      "created_at": "2025-09-14T12:21:56.464730+00:00",
+      "updated_at": "2025-09-14T12:21:56.464730+00:00"
+    },
+    {
+      "session_id": 15,
+      "request_payload": "{\"input\": \"What policies does customer 1 have?\", \"user_id\": 17, \"timestamp\": \"2025-09-14T12:29:42.453709+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 1 have?\", \"output\": \"Customer 1 has two active policies, one for Auto and one for Home.\"}, \"formatted_response\": {\"response\": \"Customer 1 has two active policies, one for Auto and one for Home.\"}, \"agent_time_ms\": 1892, \"total_time_ms\": 4002}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 16.900000000000002
+      },
+      "cost": null,
+      "response_time_ms": 1892,
+      "timestamp": "2025-09-14T12:29:42.453709+00:00",
+      "success": true,
+      "error": null,
+      "id": 36,
+      "created_at": "2025-09-14T12:29:42.453709+00:00",
+      "updated_at": "2025-09-14T12:29:42.453709+00:00"
+    },
+    {
+      "session_id": 15,
+      "request_payload": "{\"input\": \"Show me policy information for POL001\", \"user_id\": 17, \"timestamp\": \"2025-09-14T12:30:20.106757+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Show me policy information for POL001\", \"output\": \"{\\n  \\\"customer_id\\\": 1,\\n  \\\"customer_name\\\": \\\"John Doe\\\",\\n  \\\"total_policies\\\": 2,\\n  \\\"policies\\\": [\\n    {\\n      \\\"policy_id\\\": \\\"POL001\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Auto\\\",\\n      \\\"coverage_amount\\\": 50000.0,\\n      \\\"premium\\\": 1200.0,\\n      \\\"start_date\\\": \\\"2023-01-01\\\",\\n      \\\"end_date\\\": \\\"2024-01-01\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 500.0,\\n      \\\"vehicle_info\\\": {\\n        \\\"make\\\": \\\"Toyota\\\",\\n        \\\"model\\\": \\\"Camry\\\",\\n        \\\"year\\\": 2020,\\n        \\\"vin\\\": \\\"1HGBH41JXMN109186\\\",\\n        \\\"license_plate\\\": \\\"ABC-1234\\\"\\n      }\\n    },\\n    {\\n      \\\"policy_id\\\": \\\"POL002\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Home\\\",\\n      \\\"coverage_amount\\\": 250000.0,\\n      \\\"premium\\\": 2400.0,\\n      \\\"start_date\\\": \\\"2023-03-15\\\",\\n      \\\"end_date\\\": \\\"2024-03-15\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 1000.0,\\n      \\\"property_info\\\": {\\n        \\\"address\\\": \\\"123 Main St, Anytown, ST 12345\\\",\\n        \\\"property_type\\\": \\\"Single Family Home\\\",\\n        \\\"square_footage\\\": 2200,\\n        \\\"year_built\\\": 1995,\\n        \\\"roof_type\\\": \\\"Shingle\\\"\\n      }\\n    }\\n  ]\\n}\"}, \"formatted_response\": {\"response\": \"{\\n  \\\"customer_id\\\": 1,\\n  \\\"customer_name\\\": \\\"John Doe\\\",\\n  \\\"total_policies\\\": 2,\\n  \\\"policies\\\": [\\n    {\\n      \\\"policy_id\\\": \\\"POL001\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Auto\\\",\\n      \\\"coverage_amount\\\": 50000.0,\\n      \\\"premium\\\": 1200.0,\\n      \\\"start_date\\\": \\\"2023-01-01\\\",\\n      \\\"end_date\\\": \\\"2024-01-01\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 500.0,\\n      \\\"vehicle_info\\\": {\\n        \\\"make\\\": \\\"Toyota\\\",\\n        \\\"model\\\": \\\"Camry\\\",\\n        \\\"year\\\": 2020,\\n        \\\"vin\\\": \\\"1HGBH41JXMN109186\\\",\\n        \\\"license_plate\\\": \\\"ABC-1234\\\"\\n      }\\n    },\\n    {\\n      \\\"policy_id\\\": \\\"POL002\\\",\\n      \\\"customer_id\\\": 1,\\n      \\\"customer_name\\\": \\\"John Doe\\\",\\n      \\\"policy_type\\\": \\\"Home\\\",\\n      \\\"coverage_amount\\\": 250000.0,\\n      \\\"premium\\\": 2400.0,\\n      \\\"start_date\\\": \\\"2023-03-15\\\",\\n      \\\"end_date\\\": \\\"2024-03-15\\\",\\n      \\\"status\\\": \\\"Active\\\",\\n      \\\"deductible\\\": 1000.0,\\n      \\\"property_info\\\": {\\n        \\\"address\\\": \\\"123 Main St, Anytown, ST 12345\\\",\\n        \\\"property_type\\\": \\\"Single Family Home\\\",\\n        \\\"square_footage\\\": 2200,\\n        \\\"year_built\\\": 1995,\\n        \\\"roof_type\\\": \\\"Shingle\\\"\\n      }\\n    }\\n  ]\\n}\"}, \"agent_time_ms\": 36242, \"total_time_ms\": 37635}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 118.3
+      },
+      "cost": null,
+      "response_time_ms": 36242,
+      "timestamp": "2025-09-14T12:30:20.106757+00:00",
+      "success": true,
+      "error": null,
+      "id": 37,
+      "created_at": "2025-09-14T12:30:20.106757+00:00",
+      "updated_at": "2025-09-14T12:30:20.106757+00:00"
+    },
+    {
+      "session_id": 15,
+      "request_payload": "{\"input\": \"What policies does customer 2 have?\", \"user_id\": 17, \"timestamp\": \"2025-09-14T12:31:01.848757+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"What policies does customer 2 have?\", \"output\": \"Customer 2 has two active policies: POL003 (Life Insurance) and POL007 (Auto Insurance).\"}, \"formatted_response\": {\"response\": \"Customer 2 has two active policies: POL003 (Life Insurance) and POL007 (Auto Insurance).\"}, \"agent_time_ms\": 40105, \"total_time_ms\": 41724}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 7.800000000000001,
+        "estimated_output_tokens": 16.900000000000002
+      },
+      "cost": null,
+      "response_time_ms": 40105,
+      "timestamp": "2025-09-14T12:31:01.848757+00:00",
+      "success": true,
+      "error": null,
+      "id": 38,
+      "created_at": "2025-09-14T12:31:01.848757+00:00",
+      "updated_at": "2025-09-14T12:31:01.848757+00:00"
+    },
+    {
+      "session_id": 16,
+      "request_payload": "{\"input\": \"I need to file a claim for policy POL002, customer 1. It's a fire damage claim for $5000 due to a kitchen fire.\", \"user_id\": 18, \"error_timestamp\": \"2025-09-14T12:32:40.186025+00:00\"}",
+      "response_payload": "{\"error\": \"4 validation errors for submit_claim\\ncustomer_id\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\nclaim_type\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\ndescription\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\namount_claimed\\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 5389,
+      "timestamp": "2025-09-14T12:32:40.186025+00:00",
+      "success": false,
+      "error": "4 validation errors for submit_claim\ncustomer_id\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclaim_type\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\ndescription\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\namount_claimed\n  Field required [type=missing, input_value={'policy_id': 'policy_id=... amount_claimed=5000.0'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+      "id": 39,
+      "created_at": "2025-09-14T12:32:40.186025+00:00",
+      "updated_at": "2025-09-14T12:32:40.186025+00:00"
+    },
+    {
+      "session_id": 17,
+      "request_payload": "{\"input\": \"I need to file a claim for policy POL002, customer 1. It's a fire damage claim for $5000 due to a kitchen fire.\", \"user_id\": 19, \"error_timestamp\": \"2025-09-14T12:38:07.716233+00:00\"}",
+      "response_payload": "{\"error\": \"4 validation errors for submit_claim\\ncustomer_id\\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\nclaim_type\\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\ndescription\\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\\namount_claimed\\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\"}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 9325,
+      "timestamp": "2025-09-14T12:38:07.716233+00:00",
+      "success": false,
+      "error": "4 validation errors for submit_claim\ncustomer_id\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\nclaim_type\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\ndescription\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing\namount_claimed\n  Field required [type=missing, input_value={'policy_id': 'POL002, 1,...nytown, ST 12345, 5000'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.11/v/missing",
+      "id": 40,
+      "created_at": "2025-09-14T12:38:07.716233+00:00",
+      "updated_at": "2025-09-14T12:38:07.716233+00:00"
+    },
+    {
+      "session_id": 18,
+      "request_payload": "{\"input\": \"I need to file a claim for policy POL002, customer 1. It's a fire damage claim for $5000 due to a kitchen fire.\", \"user_id\": 20, \"timestamp\": \"2025-09-14T12:53:36.676608+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"I need to file a claim for policy POL002, customer 1. It's a fire damage claim for $5000 due to a kitchen fire.\", \"output\": \"The claim status is currently pending, and the initial assessment is in progress.\"}, \"formatted_response\": {\"response\": \"The claim status is currently pending, and the initial assessment is in progress.\"}, \"agent_time_ms\": 3087, \"total_time_ms\": 6126}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 29.900000000000002,
+        "estimated_output_tokens": 16.900000000000002
+      },
+      "cost": null,
+      "response_time_ms": 3087,
+      "timestamp": "2025-09-14T12:53:36.676608+00:00",
+      "success": true,
+      "error": null,
+      "id": 41,
+      "created_at": "2025-09-14T12:53:36.676608+00:00",
+      "updated_at": "2025-09-14T12:53:36.676608+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"timestamp\": \"2025-09-14T16:28:40.904689+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Hey\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 4590, \"total_time_ms\": 9045}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 1.3,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 4590,
+      "timestamp": "2025-09-14T16:28:40.904689+00:00",
+      "success": true,
+      "error": null,
+      "id": 42,
+      "created_at": "2025-09-14T16:28:40.904689+00:00",
+      "updated_at": "2025-09-14T16:28:40.904689+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 1143, \"timestamp\": \"2025-09-14T16:40:00.147210+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 4567}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 4567,
+      "timestamp": "2025-09-14T16:40:00.147210+00:00",
+      "success": true,
+      "error": null,
+      "id": 43,
+      "created_at": "2025-09-14T16:40:00.147210+00:00",
+      "updated_at": "2025-09-14T16:40:00.147210+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 708, \"timestamp\": \"2025-09-14T16:41:34.408524+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3513}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3513,
+      "timestamp": "2025-09-14T16:41:34.408524+00:00",
+      "success": true,
+      "error": null,
+      "id": 44,
+      "created_at": "2025-09-14T16:41:34.408524+00:00",
+      "updated_at": "2025-09-14T16:41:34.408524+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"hi again\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 400, \"timestamp\": \"2025-09-14T16:42:03.125917+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3401}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 2,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3401,
+      "timestamp": "2025-09-14T16:42:03.125917+00:00",
+      "success": true,
+      "error": null,
+      "id": 45,
+      "created_at": "2025-09-14T16:42:03.125917+00:00",
+      "updated_at": "2025-09-14T16:42:03.125917+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 579, \"timestamp\": \"2025-09-14T16:51:20.858841+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3476}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3476,
+      "timestamp": "2025-09-14T16:51:20.858841+00:00",
+      "success": true,
+      "error": null,
+      "id": 46,
+      "created_at": "2025-09-14T16:51:20.858841+00:00",
+      "updated_at": "2025-09-14T16:51:20.858841+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Heysdsds\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 601, \"timestamp\": \"2025-09-14T16:54:10.975941+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3334}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3334,
+      "timestamp": "2025-09-14T16:54:10.975941+00:00",
+      "success": true,
+      "error": null,
+      "id": 47,
+      "created_at": "2025-09-14T16:54:10.975941+00:00",
+      "updated_at": "2025-09-14T16:54:10.975941+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"ad\", \"user_id\": 21, \"type\": \"off_topic_blocked\"}",
+      "response_payload": "{\"response\": \"I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information, and I'll be happy to help!\"}",
+      "model_used": "classification_blocker",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 3644,
+      "timestamp": "2025-09-14T16:55:30.146894+00:00",
+      "success": true,
+      "error": null,
+      "id": 48,
+      "created_at": "2025-09-14T16:55:30.146894+00:00",
+      "updated_at": "2025-09-14T16:55:30.146894+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Help me file a claim. What do I need to provide\", \"user_id\": 21, \"timestamp\": \"2025-09-15T02:58:22.282058+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do I need to provide\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 2296, \"total_time_ms\": 8772}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 14.3,
+        "estimated_output_tokens": 28.6
+      },
+      "cost": null,
+      "response_time_ms": 2296,
+      "timestamp": "2025-09-15T02:58:22.283025+00:00",
+      "success": true,
+      "error": null,
+      "id": 49,
+      "created_at": "2025-09-15T02:58:22.283025+00:00",
+      "updated_at": "2025-09-15T02:58:22.283025+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 644, \"timestamp\": \"2025-09-15T03:00:24.079677+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 2668}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 2668,
+      "timestamp": "2025-09-15T03:00:24.079677+00:00",
+      "success": true,
+      "error": null,
+      "id": 50,
+      "created_at": "2025-09-15T03:00:24.079677+00:00",
+      "updated_at": "2025-09-15T03:00:24.079677+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 1054, \"timestamp\": \"2025-09-15T03:23:52.805017+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 5535}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 5535,
+      "timestamp": "2025-09-15T03:23:52.805017+00:00",
+      "success": true,
+      "error": null,
+      "id": 51,
+      "created_at": "2025-09-15T03:23:52.805017+00:00",
+      "updated_at": "2025-09-15T03:23:52.805017+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T03:24:11.584255+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 1723, \"total_time_ms\": 4135}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 1723,
+      "timestamp": "2025-09-15T03:24:11.584255+00:00",
+      "success": true,
+      "error": null,
+      "id": 52,
+      "created_at": "2025-09-15T03:24:11.584255+00:00",
+      "updated_at": "2025-09-15T03:24:11.584255+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T03:42:57.365781+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 3048, \"total_time_ms\": 9717}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 3048,
+      "timestamp": "2025-09-15T03:42:57.365781+00:00",
+      "success": true,
+      "error": null,
+      "id": 53,
+      "created_at": "2025-09-15T03:42:57.365781+00:00",
+      "updated_at": "2025-09-15T03:42:57.365781+00:00"
+    },
+    {
+      "session_id": 21,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T04:59:14.366226+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 3090, \"total_time_ms\": 7526}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 3090,
+      "timestamp": "2025-09-15T04:59:14.366226+00:00",
+      "success": true,
+      "error": null,
+      "id": 54,
+      "created_at": "2025-09-15T04:59:14.366226+00:00",
+      "updated_at": "2025-09-15T04:59:14.366226+00:00"
+    },
+    {
+      "session_id": 22,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:01:06.441991+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 606, \"total_time_ms\": 4704}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 606,
+      "timestamp": "2025-09-15T05:01:06.441991+00:00",
+      "success": true,
+      "error": null,
+      "id": 55,
+      "created_at": "2025-09-15T05:01:06.441991+00:00",
+      "updated_at": "2025-09-15T05:01:06.441991+00:00"
+    },
+    {
+      "session_id": 23,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:26:13.268735+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 505, \"total_time_ms\": 7815}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 505,
+      "timestamp": "2025-09-15T05:26:13.268735+00:00",
+      "success": true,
+      "error": null,
+      "id": 56,
+      "created_at": "2025-09-15T05:26:13.268735+00:00",
+      "updated_at": "2025-09-15T05:26:13.268735+00:00"
+    },
+    {
+      "session_id": 24,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:32:49.495279+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}, \"formatted_response\": {\"response\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}, \"agent_time_ms\": 879, \"total_time_ms\": 4798}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 273.0
+      },
+      "cost": null,
+      "response_time_ms": 879,
+      "timestamp": "2025-09-15T05:32:49.495279+00:00",
+      "success": true,
+      "error": null,
+      "id": 57,
+      "created_at": "2025-09-15T05:32:49.495279+00:00",
+      "updated_at": "2025-09-15T05:32:49.495279+00:00"
+    },
+    {
+      "session_id": 24,
+      "request_payload": "{\"input\": \"Hello. How are you!\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 385, \"timestamp\": \"2025-09-15T05:34:58.256823+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3178}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 4,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3178,
+      "timestamp": "2025-09-15T05:34:58.256823+00:00",
+      "success": true,
+      "error": null,
+      "id": 58,
+      "created_at": "2025-09-15T05:34:58.256823+00:00",
+      "updated_at": "2025-09-15T05:34:58.256823+00:00"
+    },
+    {
+      "session_id": 26,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 975, \"timestamp\": \"2025-09-15T05:52:19.274981+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 5054}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 5054,
+      "timestamp": "2025-09-15T05:52:19.274981+00:00",
+      "success": true,
+      "error": null,
+      "id": 59,
+      "created_at": "2025-09-15T05:52:19.274981+00:00",
+      "updated_at": "2025-09-15T05:52:19.274981+00:00"
+    },
+    {
+      "session_id": 26,
+      "request_payload": "{\"input\": \"Show me my policies\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:53:05.926993+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 1330, \"total_time_ms\": 8207}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 5.2,
+        "estimated_output_tokens": 13.0
+      },
+      "cost": null,
+      "response_time_ms": 1330,
+      "timestamp": "2025-09-15T05:53:05.927986+00:00",
+      "success": true,
+      "error": null,
+      "id": 60,
+      "created_at": "2025-09-15T05:53:05.927986+00:00",
+      "updated_at": "2025-09-15T05:53:05.927986+00:00"
+    },
+    {
+      "session_id": 27,
+      "request_payload": "{\"input\": \"Show me policies for customer ID 1\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:53:53.679991+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}, \"formatted_response\": {\"response\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}, \"agent_time_ms\": 23484, \"total_time_ms\": 29964}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 15.600000000000001
+      },
+      "cost": null,
+      "response_time_ms": 23484,
+      "timestamp": "2025-09-15T05:53:53.679991+00:00",
+      "success": true,
+      "error": null,
+      "id": 61,
+      "created_at": "2025-09-15T05:53:53.679991+00:00",
+      "updated_at": "2025-09-15T05:53:53.679991+00:00"
+    },
+    {
+      "session_id": 27,
+      "request_payload": "{\"input\": \"Show me policy details for polciy ID POL001\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:55:04.230039+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}, \"formatted_response\": {\"response\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}, \"agent_time_ms\": 35540, \"total_time_ms\": 38838}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 10.4,
+        "estimated_output_tokens": 61.1
+      },
+      "cost": null,
+      "response_time_ms": 35540,
+      "timestamp": "2025-09-15T05:55:04.230039+00:00",
+      "success": true,
+      "error": null,
+      "id": 62,
+      "created_at": "2025-09-15T05:55:04.230039+00:00",
+      "updated_at": "2025-09-15T05:55:04.230039+00:00"
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "created_at": "2025-09-14T15:00:00Z",
+    "last_updated": "2025-09-15T05:55:04.230039+00:00",
+    "total_records": {
+      "users": 21,
+      "policies": 8,
+      "claims": 10,
+      "documents": 5,
+      "sessions": 8,
+      "conversation_history": 47,
+      "llm_logs": 62
+    },
+    "schema_version": "2025.1",
+    "description": "Comprehensive InsuraGenie database containing sample insurance data for development and testing"
+  }
+}
