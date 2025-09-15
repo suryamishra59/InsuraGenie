@@ -1,34 +1,53 @@
 import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context';
-import Auth from './components/Auth';
-import Dashboard from './components/Dashboard';
+import { LoginPage, DashboardPage, NotFoundPage } from './pages';
+import PrivateRoute from './components/PrivateRoute';
 import './App.css';
 
-function AppContent() {
-    const { user, isLoading } = useAuth();
-
-    if (isLoading) {
-        return (
-            <div className="App loading">
-                <div className="loading-container">
-                    <div className="loading-spinner">🛡️</div>
-                    <p>Loading InsuraGenie...</p>
-                </div>
-            </div>
-        );
-    }
+function AppRoutes() {
+    const { user } = useAuth();
 
     return (
-        <div className="App">
-            {user ? <Dashboard /> : <Auth />}
-        </div>
+        <Routes>
+            {/* Redirect root to appropriate page */}
+            <Route 
+                path="/" 
+                element={
+                    <Navigate 
+                        to={user ? "/dashboard" : "/login"} 
+                        replace 
+                    />
+                } 
+            />
+            
+            {/* Public routes */}
+            <Route path="/login" element={<LoginPage />} />
+            
+            {/* Protected routes */}
+            <Route 
+                path="/dashboard" 
+                element={
+                    <PrivateRoute>
+                        <DashboardPage />
+                    </PrivateRoute>
+                } 
+            />
+            
+            {/* Catch-all route for 404 */}
+            <Route path="*" element={<NotFoundPage />} />
+        </Routes>
     );
 }
 
 function App() {
     return (
         <AuthProvider>
-            <AppContent />
+            <Router>
+                <div className="App">
+                    <AppRoutes />
+                </div>
+            </Router>
         </AuthProvider>
     );
 }

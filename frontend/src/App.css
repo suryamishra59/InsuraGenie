@@ -1,42 +1,37 @@
 .App {
-    text-align: center;
+    text-align: left;
     min-height: 100vh;
     background: #0F0F23;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
 }
 
-.App.loading {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Global CSS Variables */
+:root {
+    --primary-purple: #8B5CF6;
+    --dark-purple: #6D28D9;
+    --deep-purple: #5B21B6;
+    --light-purple: #A78BFA;
+    --purple-glow: rgba(139, 92, 246, 0.3);
+    --dark-bg: #0F0F23;
+    --card-bg: #1A1A2E;
+    --darker-bg: #16213E;
+    --text-primary: #FFFFFF;
+    --text-secondary: #B8B8D1;
+    --text-muted: #8B8BAE;
+    --border-color: #2D2D44;
+    --error-color: #EF4444;
+    --success-color: #10B981;
 }
 
-.loading-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 20px;
-    color: #FFFFFF;
-}
-
-.loading-spinner {
-    font-size: 3rem;
-    animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-    0%, 100% { 
-        transform: scale(1); 
-        opacity: 0.8;
-    }
-    50% { 
-        transform: scale(1.1); 
-        opacity: 1;
-    }
-}
-
-.loading-container p {
-    font-size: 1.2rem;
-    font-weight: 500;
-    color: #B8B8D1;
+/* Global styles */
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--dark-bg);
+    color: var(--text-primary);
+    overflow-x: hidden;
 }
