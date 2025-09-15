@@ -1,0 +1,916 @@
+swagger: "2.0"
+info:
+  title: "InsuraGenie API"
+  description: "AI-powered Insurance Management Platform API - OpenAI-based chat assistant for insurance claims, policies, and document management"
+  version: "1.0.0"
+  contact:
+    name: "InsuraGenie Development Team"
+    email: "support@insuragenie.com"
+  license:
+    name: "MIT"
+
+host: "localhost:5000"
+basePath: "/"
+
+schemes:
+  - "http"
+  - "https"
+
+consumes:
+  - "application/json"
+
+produces:
+  - "application/json"
+
+securityDefinitions:
+  Bearer:
+    type: "apiKey"
+    name: "Authorization"
+    in: "header"
+    description: "JWT token in the format: Bearer {token}"
+
+tags:
+  - name: "Authentication"
+    description: "User authentication and profile management"
+  - name: "Chat"
+    description: "AI chat assistant and conversation management"
+  - name: "Documents"
+    description: "Document upload, management and querying"
+  - name: "Health"
+    description: "System health and monitoring"
+
+paths:
+  # Authentication Endpoints
+  /auth/register:
+    post:
+      tags:
+        - "Authentication"
+      summary: "Register a new user"
+      description: "Create a new user account with username and password"
+      parameters:
+        - in: "body"
+          name: "body"
+          description: "User registration data"
+          required: true
+          schema:
+            type: "object"
+            required:
+              - "username"
+              - "password"
+            properties:
+              username:
+                type: "string"
+                minLength: 3
+                maxLength: 50
+                example: "john_doe"
+              password:
+                type: "string"
+                minLength: 6
+                example: "secure_password123"
+              email:
+                type: "string"
+                format: "email"
+                example: "john@example.com"
+      responses:
+        201:
+          description: "User registered successfully"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "User registered successfully"
+              user:
+                $ref: "#/definitions/User"
+        400:
+          description: "Invalid input data"
+          schema:
+            $ref: "#/definitions/Error"
+        409:
+          description: "Username already exists"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /auth/login:
+    post:
+      tags:
+        - "Authentication"
+      summary: "Login user"
+      description: "Authenticate user and return JWT token"
+      parameters:
+        - in: "body"
+          name: "body"
+          description: "User login credentials"
+          required: true
+          schema:
+            type: "object"
+            required:
+              - "username"
+              - "password"
+            properties:
+              username:
+                type: "string"
+                example: "john_doe"
+              password:
+                type: "string"
+                example: "secure_password123"
+      responses:
+        200:
+          description: "Login successful"
+          schema:
+            type: "object"
+            properties:
+              access_token:
+                type: "string"
+                example: "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9..."
+              user:
+                $ref: "#/definitions/User"
+              expires_in:
+                type: "integer"
+                example: 86400
+        400:
+          description: "Invalid credentials"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Authentication failed"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /auth/logout:
+    post:
+      tags:
+        - "Authentication"
+      summary: "Logout user"
+      description: "Deactivate user session and invalidate token"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "Logout successful"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "Logout successful"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /auth/profile:
+    get:
+      tags:
+        - "Authentication"
+      summary: "Get user profile"
+      description: "Retrieve current user profile information"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "Profile retrieved successfully"
+          schema:
+            type: "object"
+            properties:
+              user:
+                $ref: "#/definitions/User"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "User not found"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  # Chat Endpoints
+  /api/chat:
+    post:
+      tags:
+        - "Chat"
+      summary: "Send message to AI assistant"
+      description: "Send a message to the AI chat assistant for insurance-related queries"
+      security:
+        - Bearer: []
+      parameters:
+        - in: "body"
+          name: "body"
+          description: "Chat message data"
+          required: true
+          schema:
+            type: "object"
+            required:
+              - "query"
+              - "session_id"
+            properties:
+              query:
+                type: "string"
+                minLength: 1
+                maxLength: 1000
+                example: "I need help filing a car insurance claim"
+              session_id:
+                type: "integer"
+                example: 123
+      responses:
+        200:
+          description: "Chat response generated successfully"
+          schema:
+            type: "object"
+            properties:
+              response:
+                type: "string"
+                example: "I can help you file a car insurance claim. I'll need some information..."
+              metadata:
+                type: "object"
+                properties:
+                  response_time_ms:
+                    type: "integer"
+                    example: 1500
+                  classification_time_ms:
+                    type: "integer"
+                    example: 200
+                  session_id:
+                    type: "integer"
+                    example: 123
+                  timestamp:
+                    type: "string"
+                    format: "date-time"
+                    example: "2025-09-15T10:30:00Z"
+        400:
+          description: "Invalid request data"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "User or session not found"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/test:
+    post:
+      tags:
+        - "Chat"
+      summary: "Test JWT authentication"
+      description: "Simple endpoint to verify JWT token is working"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "JWT test successful"
+          schema:
+            type: "object"
+            properties:
+              user_id:
+                type: "integer"
+                example: 1
+              type:
+                type: "string"
+                example: "int"
+              username:
+                type: "string"
+                example: "john_doe"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "User not found"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/sessions:
+    get:
+      tags:
+        - "Chat"
+      summary: "Get user sessions"
+      description: "Retrieve all active sessions for the current user"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "Sessions retrieved successfully"
+          schema:
+            type: "object"
+            properties:
+              sessions:
+                type: "array"
+                items:
+                  $ref: "#/definitions/Session"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+    post:
+      tags:
+        - "Chat"
+      summary: "Create new session"
+      description: "Create a new chat session for the current user"
+      security:
+        - Bearer: []
+      responses:
+        201:
+          description: "Session created successfully"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "Session created successfully"
+              session:
+                $ref: "#/definitions/Session"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/sessions/{sessionId}:
+    delete:
+      tags:
+        - "Chat"
+      summary: "Delete session"
+      description: "Delete a specific session and its conversation history"
+      security:
+        - Bearer: []
+      parameters:
+        - name: "sessionId"
+          in: "path"
+          description: "ID of session to delete"
+          required: true
+          type: "integer"
+          format: "int64"
+      responses:
+        200:
+          description: "Session deleted successfully"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "Session deleted successfully"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "Session not found or access denied"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/history:
+    get:
+      tags:
+        - "Chat"
+      summary: "Get conversation history"
+      description: "Retrieve conversation history for a specific session"
+      security:
+        - Bearer: []
+      parameters:
+        - name: "session_id"
+          in: "query"
+          description: "ID of session to get history for"
+          required: true
+          type: "integer"
+          format: "int64"
+      responses:
+        200:
+          description: "Conversation history retrieved successfully"
+          schema:
+            type: "object"
+            properties:
+              history:
+                type: "array"
+                items:
+                  $ref: "#/definitions/ConversationEntry"
+        400:
+          description: "Session ID is required or invalid format"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "Session not found or access denied"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/query-documents:
+    post:
+      tags:
+        - "Chat"
+      summary: "Query uploaded documents"
+      description: "Search through uploaded documents using semantic search"
+      security:
+        - Bearer: []
+      parameters:
+        - in: "body"
+          name: "body"
+          description: "Document query data"
+          required: true
+          schema:
+            type: "object"
+            required:
+              - "query"
+            properties:
+              query:
+                type: "string"
+                minLength: 1
+                maxLength: 500
+                example: "What are my policy coverage details?"
+      responses:
+        200:
+          description: "Document query completed successfully"
+          schema:
+            type: "object"
+            properties:
+              response:
+                type: "string"
+                example: "Found 3 relevant documents."
+              documents:
+                type: "array"
+                items:
+                  $ref: "#/definitions/DocumentResult"
+              query:
+                type: "string"
+                example: "What are my policy coverage details?"
+        400:
+          description: "Query is required"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        503:
+          description: "Document querying service unavailable"
+          schema:
+            $ref: "#/definitions/Error"
+
+  # Document Endpoints
+  /api/documents/upload:
+    post:
+      tags:
+        - "Documents"
+      summary: "Upload document"
+      description: "Upload a PDF document for processing and storage"
+      security:
+        - Bearer: []
+      consumes:
+        - "multipart/form-data"
+      parameters:
+        - in: "formData"
+          name: "file"
+          description: "PDF file to upload"
+          required: true
+          type: "file"
+      responses:
+        201:
+          description: "Document uploaded and processed successfully"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "Document uploaded and processed successfully"
+              document:
+                $ref: "#/definitions/Document"
+              processing_stats:
+                type: "object"
+                properties:
+                  pages_processed:
+                    type: "integer"
+                    example: 5
+                  chunks_created:
+                    type: "integer"
+                    example: 12
+                  processing_time_ms:
+                    type: "integer"
+                    example: 2300
+        400:
+          description: "Invalid file or request"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        413:
+          description: "File too large"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+        503:
+          description: "Document processing service unavailable"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/documents/list:
+    get:
+      tags:
+        - "Documents"
+      summary: "List user documents"
+      description: "Retrieve all documents uploaded by the current user"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "Documents retrieved successfully"
+          schema:
+            type: "object"
+            properties:
+              documents:
+                type: "array"
+                items:
+                  $ref: "#/definitions/Document"
+              total:
+                type: "integer"
+                example: 5
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/documents/query:
+    post:
+      tags:
+        - "Documents"
+      summary: "Query documents semantically"
+      description: "Search through user's documents using semantic search"
+      security:
+        - Bearer: []
+      parameters:
+        - in: "body"
+          name: "body"
+          description: "Search query"
+          required: true
+          schema:
+            type: "object"
+            required:
+              - "query"
+            properties:
+              query:
+                type: "string"
+                minLength: 1
+                maxLength: 500
+                example: "Find information about my car insurance coverage"
+              limit:
+                type: "integer"
+                minimum: 1
+                maximum: 20
+                default: 5
+                example: 5
+      responses:
+        200:
+          description: "Document search completed"
+          schema:
+            type: "object"
+            properties:
+              results:
+                type: "array"
+                items:
+                  $ref: "#/definitions/DocumentResult"
+              query:
+                type: "string"
+                example: "Find information about my car insurance coverage"
+              total_found:
+                type: "integer"
+                example: 3
+        400:
+          description: "Invalid query"
+          schema:
+            $ref: "#/definitions/Error"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        503:
+          description: "Document search service unavailable"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/documents/{documentId}:
+    delete:
+      tags:
+        - "Documents"
+      summary: "Delete document"
+      description: "Delete a document and all associated data"
+      security:
+        - Bearer: []
+      parameters:
+        - name: "documentId"
+          in: "path"
+          description: "ID of document to delete"
+          required: true
+          type: "integer"
+          format: "int64"
+      responses:
+        200:
+          description: "Document deleted successfully"
+          schema:
+            type: "object"
+            properties:
+              message:
+                type: "string"
+                example: "Document deleted successfully"
+              deleted_chunks:
+                type: "integer"
+                example: 12
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        404:
+          description: "Document not found or access denied"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  /api/documents/stats:
+    get:
+      tags:
+        - "Documents"
+      summary: "Get document statistics"
+      description: "Retrieve document statistics for the current user"
+      security:
+        - Bearer: []
+      responses:
+        200:
+          description: "Document statistics retrieved successfully"
+          schema:
+            type: "object"
+            properties:
+              total_documents:
+                type: "integer"
+                example: 5
+              total_pages:
+                type: "integer"
+                example: 25
+              total_chunks:
+                type: "integer"
+                example: 60
+              storage_used_mb:
+                type: "number"
+                format: "float"
+                example: 12.5
+              last_upload:
+                type: "string"
+                format: "date-time"
+                example: "2025-09-15T10:30:00Z"
+        401:
+          description: "Unauthorized - Invalid or missing token"
+          schema:
+            $ref: "#/definitions/Error"
+        500:
+          description: "Internal server error"
+          schema:
+            $ref: "#/definitions/Error"
+
+  # Health Endpoint
+  /health:
+    get:
+      tags:
+        - "Health"
+      summary: "Health check"
+      description: "Check system health and database connectivity"
+      responses:
+        200:
+          description: "System is healthy"
+          schema:
+            type: "object"
+            properties:
+              status:
+                type: "string"
+                example: "healthy"
+              database:
+                type: "string"
+                example: "connected"
+              records:
+                type: "integer"
+                example: 150
+              tables:
+                type: "integer"
+                example: 5
+        500:
+          description: "System is unhealthy"
+          schema:
+            type: "object"
+            properties:
+              status:
+                type: "string"
+                example: "unhealthy"
+              error:
+                type: "string"
+                example: "Database connection failed"
+
+definitions:
+  User:
+    type: "object"
+    properties:
+      id:
+        type: "integer"
+        format: "int64"
+        example: 1
+      username:
+        type: "string"
+        example: "john_doe"
+      email:
+        type: "string"
+        format: "email"
+        example: "john@example.com"
+      created_at:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T10:30:00Z"
+      last_login:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T15:45:00Z"
+
+  Session:
+    type: "object"
+    properties:
+      id:
+        type: "integer"
+        format: "int64"
+        example: 123
+      created_at:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T10:30:00Z"
+      last_activity:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T15:45:00Z"
+      expires_at:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-16T10:30:00Z"
+      conversation_count:
+        type: "integer"
+        example: 5
+      ip_address:
+        type: "string"
+        example: "192.168.1.100"
+      user_agent:
+        type: "string"
+        example: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+  ConversationEntry:
+    type: "object"
+    properties:
+      id:
+        type: "integer"
+        format: "int64"
+        example: 456
+      question:
+        type: "string"
+        example: "I need help filing a claim"
+      answer:
+        type: "string"
+        example: "I can help you file a claim. Let me get some information..."
+      timestamp:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T10:30:00Z"
+      response_time_ms:
+        type: "integer"
+        example: 1500
+      session_id:
+        type: "integer"
+        format: "int64"
+        example: 123
+
+  Document:
+    type: "object"
+    properties:
+      id:
+        type: "integer"
+        format: "int64"
+        example: 789
+      filename:
+        type: "string"
+        example: "policy_document.pdf"
+      file_size:
+        type: "integer"
+        format: "int64"
+        example: 1048576
+      file_hash:
+        type: "string"
+        example: "e3b0c44298fc1c149afbf4c8996fb924"
+      upload_date:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T10:30:00Z"
+      pages_count:
+        type: "integer"
+        example: 5
+      chunks_count:
+        type: "integer"
+        example: 12
+      processing_status:
+        type: "string"
+        enum: ["pending", "processing", "completed", "failed"]
+        example: "completed"
+      user_id:
+        type: "integer"
+        format: "int64"
+        example: 1
+
+  DocumentResult:
+    type: "object"
+    properties:
+      content:
+        type: "string"
+        example: "Your comprehensive auto insurance coverage includes collision, liability..."
+      metadata:
+        type: "object"
+        properties:
+          document_id:
+            type: "integer"
+            example: 789
+          filename:
+            type: "string"
+            example: "policy_document.pdf"
+          page:
+            type: "integer"
+            example: 2
+          chunk_id:
+            type: "string"
+            example: "doc789_chunk_5"
+      relevance_score:
+        type: "number"
+        format: "float"
+        minimum: 0.0
+        maximum: 1.0
+        example: 0.85
+
+  Error:
+    type: "object"
+    required:
+      - "error"
+    properties:
+      error:
+        type: "string"
+        example: "Invalid request"
+      details:
+        type: "string"
+        example: "Missing required field: username"
+      timestamp:
+        type: "string"
+        format: "date-time"
+        example: "2025-09-15T10:30:00Z"
