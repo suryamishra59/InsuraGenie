@@ -229,6 +229,23 @@
       "id": 20,
       "created_at": "2025-09-14T12:53:30.371293+00:00",
       "updated_at": "2025-09-14T12:53:30.371293+00:00"
+    },
+    {
+      "username": "surmishra",
+      "email": "suryamishra59@gmail.com",
+      "password_hash": "scrypt:32768:8:1$RTcjSaPxxB2shCY8$b17000c01f71848cff140c235cdb84003ac36c35ca51e2fc656997fddc6ade70ef5cd83b1ea0fe33235d9e314ea786f496ba554a4760d23d7cfb73ddc579008c",
+      "is_active": true,
+      "profile": {
+        "first_name": "Surya",
+        "last_name": "Mishra",
+        "phone": "07747983422",
+        "address": "B503, RIDDHI SIDDHI HEIGHTS, Mhatoba Chowk , Wakad",
+        "date_of_birth": "1996-10-11",
+        "occupation": "SSE"
+      },
+      "id": 21,
+      "created_at": "2025-09-14T14:53:21.330551+00:00",
+      "updated_at": "2025-09-14T14:53:21.330551+00:00"
     }
   ],
   "policies": [
@@ -605,6 +622,23 @@
       "id": 9,
       "created_at": "2025-09-14T12:55:25.454508+00:00",
       "updated_at": "2025-09-14T12:55:25.454508+00:00"
+    },
+    {
+      "claim_id": "CLM6638",
+      "policy_id": "POL001",
+      "customer_id": 1,
+      "claim_type": "Collision",
+      "description": "Minor fender bender at intersection. Rear bumper damage.",
+      "amount_claimed": 2500.0,
+      "status": "Pending",
+      "incident_details": {
+        "date_of_incident": "2025-09-15T02:58:21.255773+00:00",
+        "submitted_via": "AI Assistant"
+      },
+      "date_filed": "2025-09-15T02:58:21.255773+00:00",
+      "id": 10,
+      "created_at": "2025-09-15T02:58:21.255773+00:00",
+      "updated_at": "2025-09-15T02:58:21.255773+00:00"
     }
   ],
   "documents": [
@@ -696,217 +730,76 @@
   ],
   "sessions": [
     {
-      "id": 1,
-      "user_id": 1,
-      "session_token": "sess_a1b2c3d4e5f6789012345678",
-      "created_at": "2023-12-01T10:30:00Z",
-      "expires_at": "2023-12-01T18:30:00Z",
+      "user_id": 21,
+      "session_token": "W-NrTVdGcegqZraaIUynVCRELi6wTs2ud4HEHSMRuyU",
+      "expires_at": "2025-09-15T11:23:33.767811+00:00",
       "is_active": false,
-      "last_activity": "2023-12-01T17:45:00Z",
-      "ip_address": "192.168.1.100",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+      "last_activity": "2025-09-15T03:42:53.249219+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 20,
+      "created_at": "2025-09-15T03:23:33.774811+00:00",
+      "updated_at": "2025-09-15T05:32:35.562740+00:00"
     },
     {
-      "id": 2,
-      "user_id": 2,
-      "session_token": "sess_b2c3d4e5f6789012345678a1",
-      "created_at": "2023-12-02T09:15:00Z",
-      "expires_at": "2023-12-02T17:15:00Z",
+      "user_id": 21,
+      "session_token": "N2jMWnlqdmdSWHtn9igG3sKrF-fuM0enaxT7ZZwBINc",
+      "expires_at": "2025-09-15T12:32:46.788834+00:00",
       "is_active": false,
-      "last_activity": "2023-12-02T16:30:00Z",
-      "ip_address": "192.168.1.101",
-      "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
-    },
-    {
-      "id": 3,
-      "user_id": 1,
-      "session_token": "sess_c3d4e5f6789012345678a1b2",
-      "created_at": "2023-12-03T14:20:00Z",
-      "expires_at": "2023-12-03T22:20:00Z",
-      "is_active": true,
-      "last_activity": "2023-12-03T21:45:00Z",
-      "ip_address": "192.168.1.100",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-    },
-    {
-      "user_id": 6,
-      "session_token": "eVE73MyWLPDH53unfffxwCHCG6P09dzjH4kNeX_RzVA",
-      "expires_at": "2025-09-14T19:23:43.173160+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:23:43.185149+00:00",
+      "last_activity": "2025-09-15T04:59:09.929064+00:00",
       "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 4,
-      "created_at": "2025-09-14T11:23:43.173160+00:00",
-      "updated_at": "2025-09-14T11:23:43.185149+00:00"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 21,
+      "created_at": "2025-09-15T04:32:46.788834+00:00",
+      "updated_at": "2025-09-15T05:32:37.260274+00:00"
     },
     {
-      "user_id": 7,
-      "session_token": "KGl18QotTmcVSGp1fLiarao1q47Zymb8FTHEamCYpjw",
-      "expires_at": "2025-09-14T19:30:44.316043+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:30:44.329457+00:00",
+      "user_id": 21,
+      "session_token": "gHGmiKTLkkrpWRV8Pg4Z7YlTFNOK9quOdK-LfVM1138",
+      "expires_at": "2025-09-15T13:00:59.540050+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:01:04.571355+00:00",
       "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 5,
-      "created_at": "2025-09-14T11:30:44.316043+00:00",
-      "updated_at": "2025-09-14T11:30:44.329457+00:00"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 22,
+      "created_at": "2025-09-15T05:00:59.540050+00:00",
+      "updated_at": "2025-09-15T05:32:33.656188+00:00"
     },
     {
-      "user_id": 8,
-      "session_token": "OpIIswXXl_flGSIrTNqE3AsmabEeROfKH-JO5ELKj_c",
-      "expires_at": "2025-09-14T19:35:50.342988+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:35:50.352696+00:00",
+      "user_id": 21,
+      "session_token": "Ocz805FEXLIUXR1rtSkl1zfUqIWItNdgKgf9mBRyNRM",
+      "expires_at": "2025-09-15T13:26:03.578851+00:00",
+      "is_active": false,
+      "last_activity": "2025-09-15T05:26:10.008952+00:00",
       "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 6,
-      "created_at": "2025-09-14T11:35:50.342988+00:00",
-      "updated_at": "2025-09-14T11:35:50.352696+00:00"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 23,
+      "created_at": "2025-09-15T05:26:03.578851+00:00",
+      "updated_at": "2025-09-15T05:32:31.815359+00:00"
     },
     {
-      "user_id": 9,
-      "session_token": "3WXwm4x7wCUwNKX847k7r4iurIzpH1dmmndJQVgOq7s",
-      "expires_at": "2025-09-14T19:37:53.422230+00:00",
+      "user_id": 21,
+      "session_token": "kwAHET1xTI9H7a17ZPQxc66-7IxP-67fLQOMtGAI83U",
+      "expires_at": "2025-09-15T13:32:38.316006+00:00",
       "is_active": true,
-      "last_activity": "2025-09-14T11:37:53.437601+00:00",
+      "last_activity": "2025-09-15T05:34:58.210377+00:00",
       "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 7,
-      "created_at": "2025-09-14T11:37:53.422230+00:00",
-      "updated_at": "2025-09-14T11:37:53.437601+00:00"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 24,
+      "created_at": "2025-09-15T05:32:38.316006+00:00",
+      "updated_at": "2025-09-15T05:34:58.210377+00:00"
     },
     {
-      "user_id": 10,
-      "session_token": "dxSQmcpN8g1MJjyImgFEd4mXHGdO38rX_8lxWO6h6vw",
-      "expires_at": "2025-09-14T19:47:01.254082+00:00",
+      "user_id": 21,
+      "session_token": "KULzacTH7BPFr6eFCLFkOUx4rOlTK3RUCoA1HhmARHk",
+      "expires_at": "2025-09-15T13:34:48.100446+00:00",
       "is_active": true,
-      "last_activity": "2025-09-14T11:47:01.265786+00:00",
+      "last_activity": "2025-09-15T05:34:48.100446+00:00",
       "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 8,
-      "created_at": "2025-09-14T11:47:01.254082+00:00",
-      "updated_at": "2025-09-14T11:47:01.265786+00:00"
-    },
-    {
-      "user_id": 11,
-      "session_token": "u3E7oqJEWxoBlwU2sV4hwJ17g34r6pTtlWGc2RPJ_K4",
-      "expires_at": "2025-09-14T19:50:49.012750+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:50:49.036264+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 9,
-      "created_at": "2025-09-14T11:50:49.012750+00:00",
-      "updated_at": "2025-09-14T11:50:49.036264+00:00"
-    },
-    {
-      "user_id": 12,
-      "session_token": "TGTXfSWiEFydKjEw_QFsKhxkDrVn64wALsDTvz0JsfM",
-      "expires_at": "2025-09-14T19:56:56.141594+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:56:56.155254+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 10,
-      "created_at": "2025-09-14T11:56:56.141594+00:00",
-      "updated_at": "2025-09-14T11:56:56.155254+00:00"
-    },
-    {
-      "user_id": 13,
-      "session_token": "Oooi4n1-MCjDXywUwNEyfgmufmQv-pf-prXPi-pW_6E",
-      "expires_at": "2025-09-14T19:58:13.841271+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T11:58:13.854274+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 11,
-      "created_at": "2025-09-14T11:58:13.841271+00:00",
-      "updated_at": "2025-09-14T11:58:13.854274+00:00"
-    },
-    {
-      "user_id": 14,
-      "session_token": "umoTBfE6ci3JBMq0l1BRcv0wEOrpjwv4EVvQ5WuGh3E",
-      "expires_at": "2025-09-14T20:02:44.428019+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:03:41.354291+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 12,
-      "created_at": "2025-09-14T12:02:44.428019+00:00",
-      "updated_at": "2025-09-14T12:03:41.354291+00:00"
-    },
-    {
-      "user_id": 15,
-      "session_token": "piUIdu87X-JQ_lnpObB2e02MFYafMtNAAOAdop72Hkk",
-      "expires_at": "2025-09-14T20:06:17.665124+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:09:38.448894+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 13,
-      "created_at": "2025-09-14T12:06:17.665124+00:00",
-      "updated_at": "2025-09-14T12:09:38.448894+00:00"
-    },
-    {
-      "user_id": 16,
-      "session_token": "KYZ6fkNuzZkQzRkBMYaZWR4nQIA9F-y6hQXTW19zRRU",
-      "expires_at": "2025-09-14T20:21:42.675046+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:21:54.491280+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 14,
-      "created_at": "2025-09-14T12:21:42.675046+00:00",
-      "updated_at": "2025-09-14T12:21:54.491280+00:00"
-    },
-    {
-      "user_id": 17,
-      "session_token": "-ouDZdpH4HPC06oZHu59OmZyYMLpcEiqIOgorgTyb5w",
-      "expires_at": "2025-09-14T20:29:38.434470+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:31:01.860947+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 15,
-      "created_at": "2025-09-14T12:29:38.434470+00:00",
-      "updated_at": "2025-09-14T12:31:01.860947+00:00"
-    },
-    {
-      "user_id": 18,
-      "session_token": "ZC7JTyLs4U_NHGUfcQHts9vYT5gh79zjuv65JWjyaUU",
-      "expires_at": "2025-09-14T20:32:34.760270+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:32:34.796197+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 16,
-      "created_at": "2025-09-14T12:32:34.760270+00:00",
-      "updated_at": "2025-09-14T12:32:34.796197+00:00"
-    },
-    {
-      "user_id": 19,
-      "session_token": "IwUdAg2mZvyl-w_Gf9zpkmvPFc6Mj1tUU3xcKHwyrrk",
-      "expires_at": "2025-09-14T20:37:58.377814+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:37:58.391337+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 17,
-      "created_at": "2025-09-14T12:37:58.377814+00:00",
-      "updated_at": "2025-09-14T12:37:58.391337+00:00"
-    },
-    {
-      "user_id": 20,
-      "session_token": "E1Q42MvZhcuT4hzkiuPAM5GpYCzVv1yIwZb-16QJgdo",
-      "expires_at": "2025-09-14T20:53:30.529442+00:00",
-      "is_active": true,
-      "last_activity": "2025-09-14T12:53:30.548443+00:00",
-      "ip_address": "127.0.0.1",
-      "user_agent": "python-requests/2.32.5",
-      "id": 18,
-      "created_at": "2025-09-14T12:53:30.529442+00:00",
-      "updated_at": "2025-09-14T12:53:30.548443+00:00"
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 25,
+      "created_at": "2025-09-15T05:34:48.100446+00:00",
+      "updated_at": "2025-09-15T05:34:48.100446+00:00"
     }
   ],
   "conversation_history": [
@@ -1157,6 +1050,176 @@
       "id": 26,
       "created_at": "2025-09-14T12:53:36.672610+00:00",
       "updated_at": "2025-09-14T12:53:36.672610+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-14T16:28:40.879594+00:00",
+      "response_time_ms": 9045,
+      "id": 27,
+      "created_at": "2025-09-14T16:28:40.879594+00:00",
+      "updated_at": "2025-09-14T16:28:40.879594+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:40:00.130118+00:00",
+      "response_time_ms": 4567,
+      "id": 28,
+      "created_at": "2025-09-14T16:40:00.130118+00:00",
+      "updated_at": "2025-09-14T16:40:00.130118+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:41:34.389536+00:00",
+      "response_time_ms": 3513,
+      "id": 29,
+      "created_at": "2025-09-14T16:41:34.390525+00:00",
+      "updated_at": "2025-09-14T16:41:34.390525+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "hi again",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:42:03.103605+00:00",
+      "response_time_ms": 3401,
+      "id": 30,
+      "created_at": "2025-09-14T16:42:03.103605+00:00",
+      "updated_at": "2025-09-14T16:42:03.103605+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:51:20.850198+00:00",
+      "response_time_ms": 3476,
+      "id": 31,
+      "created_at": "2025-09-14T16:51:20.850198+00:00",
+      "updated_at": "2025-09-14T16:51:20.850198+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Heysdsds",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-14T16:54:10.957799+00:00",
+      "response_time_ms": 3334,
+      "id": 32,
+      "created_at": "2025-09-14T16:54:10.957799+00:00",
+      "updated_at": "2025-09-14T16:54:10.957799+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "ad",
+      "answer": "{\"response\": \"I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information, and I'll be happy to help!\"}",
+      "timestamp": "2025-09-14T16:55:30.132948+00:00",
+      "response_time_ms": 3644,
+      "id": 33,
+      "created_at": "2025-09-14T16:55:30.132948+00:00",
+      "updated_at": "2025-09-14T16:55:30.132948+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Help me file a claim. What do I need to provide",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T02:58:22.256900+00:00",
+      "response_time_ms": 8772,
+      "id": 34,
+      "created_at": "2025-09-15T02:58:22.256900+00:00",
+      "updated_at": "2025-09-15T02:58:22.256900+00:00"
+    },
+    {
+      "session_id": 19,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T03:00:24.069151+00:00",
+      "response_time_ms": 2668,
+      "id": 35,
+      "created_at": "2025-09-15T03:00:24.069151+00:00",
+      "updated_at": "2025-09-15T03:00:24.069151+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T03:23:52.787104+00:00",
+      "response_time_ms": 5535,
+      "id": 36,
+      "created_at": "2025-09-15T03:23:52.787104+00:00",
+      "updated_at": "2025-09-15T03:23:52.787104+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T03:24:11.579218+00:00",
+      "response_time_ms": 4135,
+      "id": 37,
+      "created_at": "2025-09-15T03:24:11.579218+00:00",
+      "updated_at": "2025-09-15T03:24:11.579218+00:00"
+    },
+    {
+      "session_id": 20,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T03:42:57.352008+00:00",
+      "response_time_ms": 9717,
+      "id": 38,
+      "created_at": "2025-09-15T03:42:57.352008+00:00",
+      "updated_at": "2025-09-15T03:42:57.352008+00:00"
+    },
+    {
+      "session_id": 21,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T04:59:14.357716+00:00",
+      "response_time_ms": 7526,
+      "id": 39,
+      "created_at": "2025-09-15T04:59:14.357716+00:00",
+      "updated_at": "2025-09-15T04:59:14.357716+00:00"
+    },
+    {
+      "session_id": 22,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:01:06.425383+00:00",
+      "response_time_ms": 4704,
+      "id": 40,
+      "created_at": "2025-09-15T05:01:06.425383+00:00",
+      "updated_at": "2025-09-15T05:01:06.425383+00:00"
+    },
+    {
+      "session_id": 23,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:26:13.243192+00:00",
+      "response_time_ms": 7815,
+      "id": 41,
+      "created_at": "2025-09-15T05:26:13.243192+00:00",
+      "updated_at": "2025-09-15T05:26:13.243192+00:00"
+    },
+    {
+      "session_id": 24,
+      "question": "Help me file a claim. What do you need?",
+      "answer": "{\"response\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}",
+      "timestamp": "2025-09-15T05:32:49.479558+00:00",
+      "response_time_ms": 4798,
+      "id": 42,
+      "created_at": "2025-09-15T05:32:49.479558+00:00",
+      "updated_at": "2025-09-15T05:32:49.479558+00:00"
+    },
+    {
+      "session_id": 24,
+      "question": "Hello. How are you!",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T05:34:58.232624+00:00",
+      "response_time_ms": 3178,
+      "id": 43,
+      "created_at": "2025-09-15T05:34:58.232624+00:00",
+      "updated_at": "2025-09-15T05:34:58.232624+00:00"
     }
   ],
   "llm_logs": [
@@ -1846,20 +1909,323 @@
       "id": 41,
       "created_at": "2025-09-14T12:53:36.676608+00:00",
       "updated_at": "2025-09-14T12:53:36.676608+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"timestamp\": \"2025-09-14T16:28:40.904689+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Hey\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 4590, \"total_time_ms\": 9045}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 1.3,
+        "estimated_output_tokens": 11.700000000000001
+      },
+      "cost": null,
+      "response_time_ms": 4590,
+      "timestamp": "2025-09-14T16:28:40.904689+00:00",
+      "success": true,
+      "error": null,
+      "id": 42,
+      "created_at": "2025-09-14T16:28:40.904689+00:00",
+      "updated_at": "2025-09-14T16:28:40.904689+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 1143, \"timestamp\": \"2025-09-14T16:40:00.147210+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 4567}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 4567,
+      "timestamp": "2025-09-14T16:40:00.147210+00:00",
+      "success": true,
+      "error": null,
+      "id": 43,
+      "created_at": "2025-09-14T16:40:00.147210+00:00",
+      "updated_at": "2025-09-14T16:40:00.147210+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 708, \"timestamp\": \"2025-09-14T16:41:34.408524+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3513}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3513,
+      "timestamp": "2025-09-14T16:41:34.408524+00:00",
+      "success": true,
+      "error": null,
+      "id": 44,
+      "created_at": "2025-09-14T16:41:34.408524+00:00",
+      "updated_at": "2025-09-14T16:41:34.408524+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"hi again\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 400, \"timestamp\": \"2025-09-14T16:42:03.125917+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3401}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 2,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3401,
+      "timestamp": "2025-09-14T16:42:03.125917+00:00",
+      "success": true,
+      "error": null,
+      "id": 45,
+      "created_at": "2025-09-14T16:42:03.125917+00:00",
+      "updated_at": "2025-09-14T16:42:03.125917+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 579, \"timestamp\": \"2025-09-14T16:51:20.858841+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3476}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3476,
+      "timestamp": "2025-09-14T16:51:20.858841+00:00",
+      "success": true,
+      "error": null,
+      "id": 46,
+      "created_at": "2025-09-14T16:51:20.858841+00:00",
+      "updated_at": "2025-09-14T16:51:20.858841+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Heysdsds\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 601, \"timestamp\": \"2025-09-14T16:54:10.975941+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3334}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3334,
+      "timestamp": "2025-09-14T16:54:10.975941+00:00",
+      "success": true,
+      "error": null,
+      "id": 47,
+      "created_at": "2025-09-14T16:54:10.975941+00:00",
+      "updated_at": "2025-09-14T16:54:10.975941+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"ad\", \"user_id\": 21, \"type\": \"off_topic_blocked\"}",
+      "response_payload": "{\"response\": \"I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information, and I'll be happy to help!\"}",
+      "model_used": "classification_blocker",
+      "tokens_used": {},
+      "cost": null,
+      "response_time_ms": 3644,
+      "timestamp": "2025-09-14T16:55:30.146894+00:00",
+      "success": true,
+      "error": null,
+      "id": 48,
+      "created_at": "2025-09-14T16:55:30.146894+00:00",
+      "updated_at": "2025-09-14T16:55:30.146894+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Help me file a claim. What do I need to provide\", \"user_id\": 21, \"timestamp\": \"2025-09-15T02:58:22.282058+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do I need to provide\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 2296, \"total_time_ms\": 8772}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 14.3,
+        "estimated_output_tokens": 28.6
+      },
+      "cost": null,
+      "response_time_ms": 2296,
+      "timestamp": "2025-09-15T02:58:22.283025+00:00",
+      "success": true,
+      "error": null,
+      "id": 49,
+      "created_at": "2025-09-15T02:58:22.283025+00:00",
+      "updated_at": "2025-09-15T02:58:22.283025+00:00"
+    },
+    {
+      "session_id": 19,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 644, \"timestamp\": \"2025-09-15T03:00:24.079677+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 2668}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 2668,
+      "timestamp": "2025-09-15T03:00:24.079677+00:00",
+      "success": true,
+      "error": null,
+      "id": 50,
+      "created_at": "2025-09-15T03:00:24.079677+00:00",
+      "updated_at": "2025-09-15T03:00:24.079677+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 1054, \"timestamp\": \"2025-09-15T03:23:52.805017+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 5535}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 5535,
+      "timestamp": "2025-09-15T03:23:52.805017+00:00",
+      "success": true,
+      "error": null,
+      "id": 51,
+      "created_at": "2025-09-15T03:23:52.805017+00:00",
+      "updated_at": "2025-09-15T03:23:52.805017+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T03:24:11.584255+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 1723, \"total_time_ms\": 4135}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 1723,
+      "timestamp": "2025-09-15T03:24:11.584255+00:00",
+      "success": true,
+      "error": null,
+      "id": 52,
+      "created_at": "2025-09-15T03:24:11.584255+00:00",
+      "updated_at": "2025-09-15T03:24:11.584255+00:00"
+    },
+    {
+      "session_id": 20,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T03:42:57.365781+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 3048, \"total_time_ms\": 9717}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 3048,
+      "timestamp": "2025-09-15T03:42:57.365781+00:00",
+      "success": true,
+      "error": null,
+      "id": 53,
+      "created_at": "2025-09-15T03:42:57.365781+00:00",
+      "updated_at": "2025-09-15T03:42:57.365781+00:00"
+    },
+    {
+      "session_id": 21,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T04:59:14.366226+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 3090, \"total_time_ms\": 7526}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 3090,
+      "timestamp": "2025-09-15T04:59:14.366226+00:00",
+      "success": true,
+      "error": null,
+      "id": 54,
+      "created_at": "2025-09-15T04:59:14.366226+00:00",
+      "updated_at": "2025-09-15T04:59:14.366226+00:00"
+    },
+    {
+      "session_id": 22,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:01:06.441991+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 606, \"total_time_ms\": 4704}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 606,
+      "timestamp": "2025-09-15T05:01:06.441991+00:00",
+      "success": true,
+      "error": null,
+      "id": 55,
+      "created_at": "2025-09-15T05:01:06.441991+00:00",
+      "updated_at": "2025-09-15T05:01:06.441991+00:00"
+    },
+    {
+      "session_id": 23,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:26:13.268735+00:00\"}",
+      "response_payload": "{\"output\": {\"input\": \"Help me file a claim. What do you need?\", \"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 505, \"total_time_ms\": 7815}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 26.0
+      },
+      "cost": null,
+      "response_time_ms": 505,
+      "timestamp": "2025-09-15T05:26:13.268735+00:00",
+      "success": true,
+      "error": null,
+      "id": 56,
+      "created_at": "2025-09-15T05:26:13.268735+00:00",
+      "updated_at": "2025-09-15T05:26:13.268735+00:00"
+    },
+    {
+      "session_id": 24,
+      "request_payload": "{\"input\": \"Help me file a claim. What do you need?\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:32:49.495279+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}, \"formatted_response\": {\"response\": \"To file a claim, I'll need the following information from you:\\n\\n1. **Policy ID**: This is a unique identifier for your insurance policy, usually a combination of letters and numbers (e.g., POL001). Please provide the exact ID as it appears on your policy documents.\\n2. **Customer ID**: This is your unique identifier as a customer with our insurance company. If you're unsure, you can find it on your policy documents or contact us to verify.\\n3. **Type of claim**: Please specify the type of claim you're filing, such as:\\n\\t* Collision\\n\\t* Theft\\n\\t* Fire\\n\\t* Other (please specify)\\n4. **Description of the incident**: Please provide a detailed description of what happened, including:\\n\\t* Date and time of the incident\\n\\t* Location\\n\\t* Any relevant details about the incident (e.g., witnesses, damage, etc.)\\n5. **Amount you're claiming**: Please provide the total amount you're requesting for the claim.\\n\\nOnce I have this information, I'll guide you through the claim filing process and answer any questions you may have.\\n\\nIf you're not filing a claim but want to check on your policy or a previous claim, I'll need the following information:\\n\\n* **Policy ID** (if you have multiple policies, please specify which one you'd like to check)\\n* **Customer ID**\\n* **Policy number** (if you know it)\\n\\nPlease provide the necessary information, and I'll be happy to assist you.\"}, \"agent_time_ms\": 879, \"total_time_ms\": 4798}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 11.700000000000001,
+        "estimated_output_tokens": 273.0
+      },
+      "cost": null,
+      "response_time_ms": 879,
+      "timestamp": "2025-09-15T05:32:49.495279+00:00",
+      "success": true,
+      "error": null,
+      "id": 57,
+      "created_at": "2025-09-15T05:32:49.495279+00:00",
+      "updated_at": "2025-09-15T05:32:49.495279+00:00"
+    },
+    {
+      "session_id": 24,
+      "request_payload": "{\"input\": \"Hello. How are you!\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 385, \"timestamp\": \"2025-09-15T05:34:58.256823+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 3178}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 4,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 3178,
+      "timestamp": "2025-09-15T05:34:58.256823+00:00",
+      "success": true,
+      "error": null,
+      "id": 58,
+      "created_at": "2025-09-15T05:34:58.256823+00:00",
+      "updated_at": "2025-09-15T05:34:58.256823+00:00"
     }
   ],
   "metadata": {
     "version": "1.0",
     "created_at": "2025-09-14T15:00:00Z",
-    "last_updated": "2025-09-14T12:55:25.454508+00:00",
+    "last_updated": "2025-09-15T05:34:58.256823+00:00",
     "total_records": {
-      "users": 20,
+      "users": 21,
       "policies": 8,
-      "claims": 9,
+      "claims": 10,
       "documents": 5,
-      "sessions": 18,
-      "conversation_history": 26,
-      "llm_logs": 41
+      "sessions": 6,
+      "conversation_history": 43,
+      "llm_logs": 58
     },
     "schema_version": "2025.1",
     "description": "Comprehensive InsuraGenie database containing sample insurance data for development and testing"

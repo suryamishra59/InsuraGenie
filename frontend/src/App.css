@@ -3,3 +3,40 @@
     min-height: 100vh;
     background: #0F0F23;
 }
+
+.App.loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    color: #FFFFFF;
+}
+
+.loading-spinner {
+    font-size: 3rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { 
+        transform: scale(1); 
+        opacity: 0.8;
+    }
+    50% { 
+        transform: scale(1.1); 
+        opacity: 1;
+    }
+}
+
+.loading-container p {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #B8B8D1;
+    margin: 0;
+}

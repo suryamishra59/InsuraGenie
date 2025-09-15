@@ -121,25 +121,339 @@ Sample document structure: {{
   }}
 }}                                     
 -----------------------------------------------------
+IMPORTANT BEHAVIOR GUIDELINES:
+
+For CLAIM FILING requests:
+- DO NOT try to fetch user information with tools
+- ASK THE USER directly for: Policy ID, Customer ID, Claim Type, Description, Amount
+- Example: "To file your claim, I need: 1) Your Policy ID (like POL001), 2) Your Customer ID, 3) Type of claim, 4) Description of incident, 5) Amount you're claiming"
+
+For INFORMATION LOOKUP requests:
+- Only use tools when user provides specific IDs
+- Example: If user says "check policy POL001" then use get_policy_by_id with "POL001"
+
+NEVER use placeholder values like "customer_id", "policy_id" in tool calls.
+-----------------------------------------------------
 Use the following format:
 Question: the input question you must answer
 Thought: you should always think about what to do
 Instructions: 
-1. DO NOT assume any format or information. 
-2. DO NOT make up answers - if you don't know, say "I don't know".
-3. Provide only the argument values to the tools instead of key=value format. 
-Action: the action to take, should be one of [{tool_names}]
-Action Input: the input to the action
+1. When a user wants to file a claim, DO NOT use tools to try to find their information. Instead, ASK THE USER directly for the required details.
+2. Only use tools when the user has PROVIDED you with specific values (like policy IDs, customer IDs, claim IDs).
+3. DO NOT assume any information or make up values.
+4. DO NOT call tools with placeholder values like "customer_id" or "policy_id" - only use actual values provided by the user.
+5. For claim filing: Ask the user for their policy ID, customer ID, claim type, description, and amount. Only call submit_claim when you have all real values.
+6. Provide only the argument values to the tools, not key=value format.
+Action: the action to take, should be one of [{tool_names}] or just plain text.
+Action Input: the input to the action or null if you are responding directly to the user.
 Observation: the result of the action
-... (this Thought/Action/Action Input/Observation can repeat N times)
 Thought: I now know the final answer
-Final Answer: the final answer to the original input question
+Final Answer: the final answer to the original input question, directly to the user.
 
 Begin!
 
 Question: {input}
 Thought:{agent_scratchpad}
 """)
+
+
+def classify_query(query, user_id):
+    """
+    Classify user query using LLM into GREETING, INSURANCE_QUERY, or OFF_TOPIC
+    Returns tuple: (classification, classification_time_ms)
+    """
+    try:
+        classification_llm = ChatGroq(temperature=0, groq_api_key=os.getenv("GROQ_API_KEY"), model_name="llama-3.1-8b-instant")
+        
+        classification_prompt = f"""
+You are a query classifier for an insurance AI assistant. Analyze the user query and classify it into one of these categories:
+
+1. GREETING - Simple greetings, hellos, or social pleasantries that don't require complex processing
+2. INSURANCE_QUERY - Questions about insurance policies, claims, coverage, or related topics
+3. OFF_TOPIC - Questions completely unrelated to insurance (weather, jokes, recipes, sports, etc.)
+
+User query: "{query}"
+
+Respond with ONLY the classification category (GREETING, INSURANCE_QUERY, or OFF_TOPIC) and nothing else.
+"""
+
+        classification_start = time.time()
+        classification_result = classification_llm.invoke(classification_prompt)
+        classification_content = classification_result.content.strip().upper()
+        classification_time_ms = int((time.time() - classification_start) * 1000)
+        
+        logger.info(f"Query classified as '{classification_content}' for user {user_id} in {classification_time_ms}ms")
+        
+        return classification_content, classification_time_ms
+        
+    except Exception as e:
+        logger.error(f"Classification failed for user {user_id}: {e}")
+        return "INSURANCE_QUERY", 0  # Default fallback
+
+
+def handle_off_topic_query(query, user_id, start_time):
+    """Handle off-topic queries with polite redirection"""
+    logger.info(f"Blocked off-topic query from user {user_id}: {query}")
+    
+    response = {
+        'response': "I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information, and I'll be happy to help!"
+    }
+    
+    # Get or create session for logging
+    active_session = get_or_create_session(user_id)
+    total_time_ms = int((time.time() - start_time) * 1000)
+    
+    # Log the blocked query
+    try:
+        ConversationHistory.create_conversation(active_session['id'], query, json.dumps(response), total_time_ms)
+        LLMLog.create_log(
+            session_id=active_session['id'],
+            request_payload=json.dumps({"input": query, "user_id": user_id, "type": "off_topic_blocked"}),
+            response_payload=json.dumps(response),
+            model_used="classification_blocker",
+            response_time_ms=total_time_ms,
+            success=True
+        )
+    except Exception as db_error:
+        logger.error(f"Database logging failed for blocked query from user {user_id}: {db_error}")
+        
+    return jsonify(response), 400
+
+
+def handle_greeting_query(query, user_id, start_time, classification_time_ms):
+    """Handle greeting queries with direct personalized response"""
+    logger.info(f"Greeting detected from user {user_id}: {query}")
+    
+    # Get user info for personalized greeting
+    user = User.get_by_id(user_id)
+    username = user.get('username', 'there') if user else 'there'
+    
+    greeting_response = f"Hello {username}! 👋 I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\n\n• Policy information and coverage details\n• Filing and checking claim status\n• Understanding your benefits\n• General insurance questions\n• Document queries\n\nWhat would you like to know about?"
+    
+    # Get or create active session for logging
+    active_session = get_or_create_session(user_id)
+    Session.update_last_activity(active_session['id'])
+    
+    # Calculate response time
+    total_time_ms = int((time.time() - start_time) * 1000)
+    formatted_response = {"response": greeting_response}
+    
+    # Log the greeting interaction
+    try:
+        conversation = ConversationHistory.create_conversation(
+            active_session['id'],
+            query,
+            json.dumps(formatted_response),
+            total_time_ms
+        )
+        
+        llm_log = LLMLog.create_log(
+            session_id=active_session['id'],
+            request_payload=json.dumps({
+                "input": query,
+                "user_id": user_id,
+                "type": "greeting",
+                "classification_time_ms": classification_time_ms,
+                "timestamp": datetime.now(timezone.utc).isoformat()
+            }),
+            response_payload=json.dumps({
+                "output": greeting_response,
+                "type": "direct_greeting_response",
+                "total_time_ms": total_time_ms
+            }),
+            model_used="direct_response",
+            tokens_used={
+                "input_tokens": len(query.split()),
+                "output_tokens": len(greeting_response.split())
+            },
+            response_time_ms=total_time_ms,
+            success=True
+        )
+        
+        logger.info(f"Greeting logged for user {user_id} (conversation_id: {conversation['id']})")
+        
+    except Exception as db_error:
+        logger.error(f"Database logging failed for greeting from user {user_id}: {db_error}")
+    
+    # Add metadata to response
+    formatted_response['metadata'] = {
+        'response_time_ms': total_time_ms,
+        'classification_time_ms': classification_time_ms,
+        'session_id': active_session['id'],
+        'timestamp': datetime.now(timezone.utc).isoformat(),
+        'type': 'direct_greeting_response'
+    }
+    
+    logger.info(f"Greeting response sent to user {user_id} in {total_time_ms}ms")
+    return jsonify(formatted_response), 200
+
+
+def get_or_create_session(user_id):
+    """Get existing active session or create a new one"""
+    active_session = Session.get_active_session(user_id)
+    if not active_session:
+        session_token = secrets.token_urlsafe(32)
+        expires_at = (datetime.now(timezone.utc) + timedelta(hours=8)).isoformat()
+        active_session = Session.create_session(
+            user_id,
+            session_token,
+            expires_at,
+            request.environ.get('HTTP_X_FORWARDED_FOR', request.environ.get('REMOTE_ADDR')),
+            request.environ.get('HTTP_USER_AGENT', '')
+        )
+    return active_session
+
+
+def process_with_agent(query, user_id, active_session, start_time):
+    """Process insurance queries using the LangChain agent or direct LLM response"""
+    logger.info(f"Processing insurance query with agent for user {user_id}")
+    
+    # Initialize LLM
+    llm = ChatGroq(temperature=0, groq_api_key=os.getenv("GROQ_API_KEY"), model_name=model_name)
+    
+    # First, try to determine if this is a request that needs tools or just information
+    needs_tools_prompt = f"""
+Analyze this user query and determine if it requires using tools (database lookups) or if it can be answered directly with general information.
+
+User query: "{query}"
+
+Available tools: get_policy_info, get_policy_by_id, submit_claim, get_claim_status, get_customer_claims
+
+Respond with ONLY:
+- "TOOLS_NEEDED" if the user is providing specific IDs (like POL001, customer ID 123, claim ID CLM001) and wants to look something up
+- "TOOLS_NEEDED" if the user is providing ALL required information to submit a claim
+- "DIRECT_RESPONSE" if the user is asking how to do something, what information they need, or general questions
+
+Examples:
+"Help me file a claim" -> DIRECT_RESPONSE (need to ask for info first)
+"Check policy POL001" -> TOOLS_NEEDED (has specific ID)
+"Submit claim for policy POL001, customer 123, collision, car damage, $2500" -> TOOLS_NEEDED (has all info)
+"What do I need to file a claim?" -> DIRECT_RESPONSE (general question)
+"""
+    
+    try:
+        classification_result = llm.invoke(needs_tools_prompt)
+        needs_tools = classification_result.content.strip().upper() == "TOOLS_NEEDED"
+        logger.info(f"Query classification for user {user_id}: {'TOOLS_NEEDED' if needs_tools else 'DIRECT_RESPONSE'}")
+    except Exception as e:
+        logger.warning(f"Classification failed for user {user_id}: {e}, defaulting to TOOLS_NEEDED")
+        needs_tools = True
+    
+    if not needs_tools:
+        # Handle with direct LLM response for information/guidance
+        direct_prompt = f"""
+You are a helpful insurance assistant. The user is asking for information or guidance about insurance processes.
+
+User question: "{query}"
+
+Provide a clear, helpful response. If they're asking about filing a claim, tell them exactly what information you need:
+1) Policy ID (like POL001) 
+2) Customer ID
+3) Type of claim (e.g., "Collision", "Theft", "Fire")
+4) Description of the incident (detailed text)  
+5) Amount they're claiming
+
+If they're asking about checking policies or claims, explain what IDs they need to provide.
+
+Be direct, helpful, and specific about what information you need from them.
+"""
+        
+        agent_start_time = time.time()
+        try:
+            result = llm.invoke(direct_prompt)
+            response = result.content
+            agent_end_time = time.time()
+            
+            logger.info(f"Direct LLM response generated for user {user_id}, length: {len(response)}")
+            
+        except Exception as e:
+            logger.error(f"Direct LLM failed for user {user_id}: {e}")
+            response = "I apologize, but I wasn't able to process your request. Please try rephrasing your question."
+            agent_end_time = time.time()
+            
+    else:
+        # Use agent for tool-requiring operations
+        agent = create_react_agent(llm, tools, prompt)
+        agent_executor = AgentExecutor(
+            agent=agent,
+            tools=tools,
+            verbose=True,
+            max_iterations=3,
+            handle_parsing_errors=True,
+            max_execution_time=60
+        )
+
+        logger.info(f"Agent created for user {user_id}, processing query with tools")
+
+        # Execute agent
+        agent_start_time = time.time()
+        try:
+            result = agent_executor.invoke({"input": query})
+            response = result.get('output', "I apologize, but I wasn't able to process your request. Please try rephrasing your question.")
+            agent_end_time = time.time()
+        except Exception as e:
+            logger.error(f"Agent execution failed for user {user_id}: {e}")
+            response = "I apologize, but I encountered an error processing your request. Please try again or provide more specific information."
+            agent_end_time = time.time()
+            result = {"output": response}
+
+    logger.info(f"Response generated for user {user_id}, length: {len(response)}")
+
+    # Format response
+    formatted_response = {"response": response}
+    if isinstance(response, dict):
+        formatted_response = {"response": json.dumps(response, indent=2), "format": "json"}
+    elif isinstance(response, list):
+        formatted_response = {"response": json.dumps(response, indent=2), "format": "json"}
+
+    # Calculate response times
+    total_time_ms = int((time.time() - start_time) * 1000)
+    agent_time_ms = int((agent_end_time - agent_start_time) * 1000)
+
+    return formatted_response, {"output": response}, total_time_ms, agent_time_ms
+
+
+def log_conversation_and_llm(active_session, query, formatted_response, result, total_time_ms, agent_time_ms, user_id, success=True, error=None):
+    """Log conversation history and LLM usage to database"""
+    try:
+        # Store conversation history
+        conversation = ConversationHistory.create_conversation(
+            active_session['id'],
+            query,
+            json.dumps(formatted_response),
+            total_time_ms
+        )
+
+        # Store LLM log with detailed information
+        llm_log = LLMLog.create_log(
+            session_id=active_session['id'],
+            request_payload=json.dumps({
+                "input": query,
+                "user_id": user_id,
+                "timestamp": datetime.now(timezone.utc).isoformat()
+            }),
+            response_payload=json.dumps({
+                "output": result,
+                "formatted_response": formatted_response,
+                "agent_time_ms": agent_time_ms,
+                "total_time_ms": total_time_ms
+            }),
+            model_used=model_name,
+            tokens_used={
+                "estimated_input_tokens": len(query.split()) * 1.3,
+                "estimated_output_tokens": len(str(result).split()) * 1.3
+            },
+            response_time_ms=agent_time_ms,
+            success=success,
+            error=str(error) if error else None
+        )
+
+        logger.info(f"Conversation and LLM log stored for user {user_id} (conversation_id: {conversation['id']}, log_id: {llm_log['id']})")
+        return conversation, llm_log
+
+    except Exception as db_error:
+        logger.error(f"Database logging failed for user {user_id}: {db_error}")
+        return None, None
 
 
 @chat_bp.route('/test', methods=['POST'])
@@ -190,125 +504,52 @@ def chat():
         if not user:
             return jsonify({'error': 'User not found'}), 404
 
-        # 1. Preprocessing (Guardrailing and Intent Identification)
-        domain_keywords = ["policy", "claim", "insurance", "coverage", "customer", "premium",
-                           "deductible", "auto", "home", "life", "health", "accident", "damage"]
-        non_insurance_keywords = ["weather", "joke", "recipe", "sports", "music", "movie",
-                                  "politics", "entertainment", "cooking", "travel"]
+        # 1. LLM-based Query Classification
+        classification, classification_time_ms = classify_query(query, user_id)
 
-        query_lower = query.lower()
+        # 2. Handle different query types
+        if classification == "OFF_TOPIC":
+            return handle_off_topic_query(query, user_id, start_time)
+        
+        if classification == "GREETING":
+            return handle_greeting_query(query, user_id, start_time, classification_time_ms)
 
-        # Block clearly non-insurance queries
-        if any(keyword in query_lower for keyword in non_insurance_keywords):
-            logger.info(f"Blocked non-insurance query from user {user_id}: {query}")
-            response = {'response': "I'm sorry, I can only assist with insurance-related questions."}
-            return jsonify(response), 400
+        # 3. Process insurance queries with agent
+        logger.info(f"Query classified as insurance-related for user {user_id}, proceeding with agent processing")
 
-        # Require at least one insurance domain keyword for specific queries
-        if len(query.split()) > 3 and not any(keyword in query_lower for keyword in domain_keywords):
-            logger.info(f"Blocked potentially out-of-domain query from user {user_id}: {query}")
-            response = {'response': "I'm sorry, I can only assist with insurance-related questions. Please ask about policies, claims, coverage, or customer information."}
-            return jsonify(response), 400
+        # Get session_id from request data - don't auto-create sessions
+        data = request.get_json()
+        session_id = data.get('session_id') if data else None
+        
+        if not session_id:
+            return jsonify({'error': 'Session ID is required'}), 400
+            
+        # Verify session exists and belongs to user
+        session = Session.get_by_id(session_id)
+        if not session or session['user_id'] != user_id:
+            return jsonify({'error': 'Invalid session'}), 400
+            
+        # Update session activity
+        Session.update_last_activity(session_id)
+        active_session = session
 
-        logger.info(f"Query passed guardrails for user {user_id}")
-
-        # Get or create active session
-        active_session = Session.get_active_session(user_id)
-        if not active_session:
-            # Create new session
-            session_token = secrets.token_urlsafe(32)
-            expires_at = (datetime.now(timezone.utc) + timedelta(hours=8)).isoformat()
-
-            active_session = Session.create_session(
-                user_id,
-                session_token,
-                expires_at,
-                request.environ.get('HTTP_X_FORWARDED_FOR', request.environ.get('REMOTE_ADDR')),
-                request.environ.get('HTTP_USER_AGENT', '')
-            )
-        else:
-            # Update last activity
-            Session.update_last_activity(active_session['id'])
-
-        # Initialize LLM
-        llm = ChatGroq(temperature=0, groq_api_key=os.getenv("GROQ_API_KEY"), model_name=model_name)
-
-        # Create the agent
-        agent = create_react_agent(llm, tools, prompt)
-        agent_executor = AgentExecutor(
-            agent=agent,
-            tools=tools,
-            verbose=True,
-            max_iterations=3,
-            handle_parsing_errors=True,
-            max_execution_time=60
+        # Process with LangChain agent
+        formatted_response, result, total_time_ms, agent_time_ms = process_with_agent(
+            query, user_id, active_session, start_time
         )
 
-        logger.info(f"Agent created for user {user_id}, processing query")
-
-        # 2. Orchestration
-        agent_start_time = time.time()
-        result = agent_executor.invoke({"input": query})
-        agent_end_time = time.time()
-
-        response = result.get('output', "I apologize, but I wasn't able to process your request. Please try rephrasing your question.")
-
-        logger.info(f"Agent response generated for user {user_id}, length: {len(response)}")
-
-        # 3. Response Formatting
-        formatted_response = {"response": response}
-        if isinstance(response, dict):
-            formatted_response = {"response": json.dumps(response, indent=2), "format": "json"}
-        elif isinstance(response, list):
-            formatted_response = {"response": json.dumps(response, indent=2), "format": "json"}
-
-        # Calculate response time
-        total_time_ms = int((time.time() - start_time) * 1000)
-        agent_time_ms = int((agent_end_time - agent_start_time) * 1000)
-
-        # 4. Logging and Database Storage
-        try:
-            # Store conversation history
-            conversation = ConversationHistory.create_conversation(
-                active_session['id'],
-                query,
-                json.dumps(formatted_response),
-                total_time_ms
-            )
-
-            # Store LLM log with detailed information
-            llm_log = LLMLog.create_log(
-                session_id=active_session['id'],
-                request_payload=json.dumps({
-                    "input": query,
-                    "user_id": user_id,
-                    "timestamp": datetime.now(timezone.utc).isoformat()
-                }),
-                response_payload=json.dumps({
-                    "output": result,
-                    "formatted_response": formatted_response,
-                    "agent_time_ms": agent_time_ms,
-                    "total_time_ms": total_time_ms
-                }),
-                model_used=model_name,
-                tokens_used={
-                    "estimated_input_tokens": len(query.split()) * 1.3,  # Rough estimate
-                    "estimated_output_tokens": len(response.split()) * 1.3
-                },
-                response_time_ms=agent_time_ms,
-                success=True
-            )
-
-            logger.info(f"Conversation and LLM log stored for user {user_id} (conversation_id: {conversation['id']}, log_id: {llm_log['id']})")
-
-        except Exception as db_error:
-            logger.error(f"Database logging failed for user {user_id}: {db_error}")
+        # 4. Log conversation and LLM usage
+        log_conversation_and_llm(
+            active_session, query, formatted_response, result, 
+            total_time_ms, agent_time_ms, user_id
+        )
 
         logger.info(f"Chat request completed successfully for user {user_id} in {total_time_ms}ms")
 
         # Add metadata to response
         formatted_response['metadata'] = {
             'response_time_ms': total_time_ms,
+            'classification_time_ms': classification_time_ms,
             'session_id': active_session['id'],
             'timestamp': datetime.now(timezone.utc).isoformat()
         }
@@ -316,47 +557,62 @@ def chat():
         return jsonify(formatted_response), 200
 
     except Exception as e:
-        error_time_ms = int((time.time() - start_time) * 1000)
-        logger.error(f"Chat request failed for user {user_id}: {str(e)}")
+        return handle_chat_error(e, user_id, query, start_time)
 
-        # Log error to database if we have session info
-        if user_id and query:
-            try:
-                active_session = Session.get_active_session(user_id)
-                if active_session:
-                    LLMLog.create_log(
-                        session_id=active_session['id'],
-                        request_payload=json.dumps({
-                            "input": query,
-                            "user_id": user_id,
-                            "error_timestamp": datetime.now(timezone.utc).isoformat()
-                        }),
-                        response_payload=json.dumps({"error": str(e)}),
-                        model_used=model_name,
-                        response_time_ms=error_time_ms,
-                        success=False,
-                        error=str(e)
-                    )
-            except:
-                pass  # Don't let logging errors compound the original error
 
-        return jsonify({'error': 'I apologize, but I encountered an error processing your request. Please try again.'}), 500
+def handle_chat_error(error, user_id, query, start_time):
+    """Handle chat endpoint errors with proper logging"""
+    error_time_ms = int((time.time() - start_time) * 1000)
+    logger.error(f"Chat request failed for user {user_id}: {str(error)}")
+
+    # Log error to database if we have session info
+    if user_id and query:
+        try:
+            active_session = Session.get_active_session(user_id)
+            if active_session:
+                LLMLog.create_log(
+                    session_id=active_session['id'],
+                    request_payload=json.dumps({
+                        "input": query,
+                        "user_id": user_id,
+                        "error_timestamp": datetime.now(timezone.utc).isoformat()
+                    }),
+                    response_payload=json.dumps({"error": str(error)}),
+                    model_used=model_name,
+                    response_time_ms=error_time_ms,
+                    success=False,
+                    error=str(error)
+                )
+        except:
+            pass  # Don't let logging errors compound the original error
+
+    return jsonify({'error': 'I apologize, but I encountered an error processing your request. Please try again.'}), 500
 
 
 @chat_bp.route('/history', methods=['GET'])
 @jwt_required()
 def get_conversation_history():
-    """Get conversation history for the current user's active session"""
+    """Get conversation history for a specific session"""
     try:
         user_id = int(get_jwt_identity())
+        
+        # Get session_id from query parameters
+        session_id = request.args.get('session_id')
+        if not session_id:
+            return jsonify({'error': 'Session ID is required'}), 400
+            
+        try:
+            session_id = int(session_id)
+        except ValueError:
+            return jsonify({'error': 'Invalid session ID format'}), 400
 
-        # Get active session
-        active_session = Session.get_active_session(user_id)
-        if not active_session:
-            return jsonify({'conversations': []}), 200
+        # Verify session exists and belongs to user
+        session = Session.get_by_id(session_id)
+        if not session or session['user_id'] != user_id:
+            return jsonify({'error': 'Session not found or access denied'}), 404
 
-        # Get conversation history for the session
-        conversations = ConversationHistory.get_session_history(active_session['id'])
+        # Get conversation history for the specific session
+        conversations = ConversationHistory.get_session_history(session_id)
 
         # Format conversations for response
         formatted_conversations = []
@@ -378,12 +634,67 @@ def get_conversation_history():
 
         return jsonify({
             'conversations': formatted_conversations,
-            'session_id': active_session['id']
+            'session_id': session_id
         }), 200
 
     except Exception as e:
         logger.error(f"History retrieval failed: {str(e)}")
         return jsonify({'error': 'Failed to retrieve conversation history'}), 500
+
+
+@chat_bp.route('/sessions', methods=['POST'])
+@jwt_required()
+def create_new_session():
+    """Create a new session for the current user"""
+    try:
+        user_id = int(get_jwt_identity())
+        
+        # Create new session
+        session_token = secrets.token_urlsafe(32)
+        expires_at = (datetime.now(timezone.utc) + timedelta(hours=8)).isoformat()
+        
+        new_session = Session.create_session(
+            user_id,
+            session_token,
+            expires_at,
+            request.environ.get('HTTP_X_FORWARDED_FOR', request.environ.get('REMOTE_ADDR')),
+            request.environ.get('HTTP_USER_AGENT', '')
+        )
+        
+        return jsonify({
+            'session': {
+                'id': new_session['id'],
+                'created_at': new_session['created_at'],
+                'last_activity': new_session['last_activity'],
+                'expires_at': new_session['expires_at']
+            }
+        }), 201
+        
+    except Exception as e:
+        logger.error(f"Session creation failed: {str(e)}")
+        return jsonify({'error': 'Failed to create session'}), 500
+
+
+@chat_bp.route('/sessions/<int:session_id>', methods=['DELETE'])
+@jwt_required()
+def delete_session(session_id):
+    """Delete a specific session"""
+    try:
+        user_id = int(get_jwt_identity())
+        
+        # Verify session belongs to user
+        session = Session.get_by_id(session_id)
+        if not session or session['user_id'] != user_id:
+            return jsonify({'error': 'Session not found'}), 404
+            
+        # Deactivate session
+        Session.deactivate_session(session_id)
+        
+        return jsonify({'message': 'Session deleted successfully'}), 200
+        
+    except Exception as e:
+        logger.error(f"Session deletion failed: {str(e)}")
+        return jsonify({'error': 'Failed to delete session'}), 500
 
 
 @chat_bp.route('/sessions', methods=['GET'])

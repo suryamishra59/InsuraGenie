@@ -1,7 +1,7 @@
 class ApiService {
     constructor() {
         this.baseURL = process.env.REACT_APP_API_BASE_URL || 'http://localhost:5000';
-        this.timeout = parseInt(process.env.REACT_APP_API_TIMEOUT) || 10000;
+        this.timeout = parseInt(process.env.REACT_APP_API_TIMEOUT) || 60000;
         this.tokenKey = process.env.REACT_APP_TOKEN_KEY || 'access_token';
     }
 

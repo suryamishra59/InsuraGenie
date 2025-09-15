@@ -31,14 +31,19 @@ def get_policy_info(customer_id) -> dict:
         (vehicle_info for Auto, property_info for Home/Renters, beneficiaries for Life, network for Health)
     """
     try:
-        # Handle case where LangChain passes 'customer_id=456' as a string
-        if isinstance(customer_id, str) and '=' in customer_id:
-            # Extract the actual customer ID from 'customer_id=456' format
-            if customer_id.startswith('customer_id='):
-                customer_id = customer_id.replace('customer_id=', '')
-            else:
-                # Handle other potential formats
-                customer_id = customer_id.split('=')[-1]
+        # Handle case where LangChain passes 'customer_id=456' as a string or just 'customer_id'
+        if isinstance(customer_id, str):
+            # If it's just 'customer_id' without a value, return clear error
+            if customer_id.lower() in ['customer_id', 'none', 'null', '']:
+                return {"error": "No customer ID provided. Please provide an actual customer ID number (e.g., 1, 2, 3)."}
+            
+            # Handle 'customer_id=456' format
+            if '=' in customer_id:
+                if customer_id.startswith('customer_id='):
+                    customer_id = customer_id.replace('customer_id=', '').strip('"')
+                else:
+                    # Handle other potential formats
+                    customer_id = customer_id.split('=')[-1].strip('"')
         
         # Convert customer_id to int if it's a string
         customer_id = int(customer_id)
@@ -185,25 +190,43 @@ def get_policy_by_id(policy_id) -> dict:
 
 
 @tool
-def submit_claim(policy_id, customer_id=None, claim_type=None, description=None, amount_claimed=None) -> dict:
+def submit_claim(policy_id, customer_id, claim_type, description, amount_claimed) -> dict:
     """
     Submits a new insurance claim with validation and generates claim ID.
     
     This tool validates customer and policy information, checks policy status,
     creates a new claim with a unique claim ID, and provides next steps.
     
+    ALL PARAMETERS ARE REQUIRED - do not call this tool unless you have 
+    actual values from the user for all parameters.
+    
     Args:
-        policy_id: The policy ID for the claim
-        customer_id: The customer ID filing the claim  
-        claim_type: Type of claim (Collision, Theft, Fire, etc.)
-        description: Description of the incident
-        amount_claimed: The amount being claimed
+        policy_id: The policy ID for the claim (e.g., "POL001")
+        customer_id: The customer ID filing the claim (e.g., 1)
+        claim_type: Type of claim (e.g., "Collision", "Theft", "Fire")
+        description: Description of the incident (detailed text)
+        amount_claimed: The amount being claimed (e.g., 2500.0)
     
     Returns:
         dict: Submission status, generated claim_id, customer details, claim information, 
         and next steps instructions for the customer
     """
     try:
+        # Validate that all required parameters have actual values (not placeholders or None)
+        if not policy_id or str(policy_id).lower() in ['policy_id', 'none', 'null', '']:
+            return {"error": "Policy ID is required. Please provide your actual policy ID (e.g., POL001)."}
+        
+        if not customer_id or str(customer_id).lower() in ['customer_id', 'none', 'null', '']:
+            return {"error": "Customer ID is required. Please provide your customer ID number."}
+            
+        if not claim_type or str(claim_type).lower() in ['claim_type', 'none', 'null', '']:
+            return {"error": "Claim type is required. Please specify what type of claim this is (e.g., Collision, Theft, Fire)."}
+            
+        if not description or str(description).lower() in ['description', 'none', 'null', '']:
+            return {"error": "Description is required. Please provide details about what happened."}
+            
+        if not amount_claimed or str(amount_claimed).lower() in ['amount_claimed', 'none', 'null', '']:
+            return {"error": "Amount claimed is required. Please specify how much you are claiming."}
         # Handle case where LangChain passes all parameters as comma-separated string in policy_id
         if isinstance(policy_id, str) and ',' in policy_id and customer_id is None:
             # Split the comma-separated string
