@@ -781,25 +781,49 @@
       "user_id": 21,
       "session_token": "kwAHET1xTI9H7a17ZPQxc66-7IxP-67fLQOMtGAI83U",
       "expires_at": "2025-09-15T13:32:38.316006+00:00",
-      "is_active": true,
+      "is_active": false,
       "last_activity": "2025-09-15T05:34:58.210377+00:00",
       "ip_address": "127.0.0.1",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
       "id": 24,
       "created_at": "2025-09-15T05:32:38.316006+00:00",
-      "updated_at": "2025-09-15T05:34:58.210377+00:00"
+      "updated_at": "2025-09-15T05:50:52.794833+00:00"
     },
     {
       "user_id": 21,
       "session_token": "KULzacTH7BPFr6eFCLFkOUx4rOlTK3RUCoA1HhmARHk",
       "expires_at": "2025-09-15T13:34:48.100446+00:00",
-      "is_active": true,
+      "is_active": false,
       "last_activity": "2025-09-15T05:34:48.100446+00:00",
       "ip_address": "127.0.0.1",
       "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
       "id": 25,
       "created_at": "2025-09-15T05:34:48.100446+00:00",
-      "updated_at": "2025-09-15T05:34:48.100446+00:00"
+      "updated_at": "2025-09-15T05:51:27.772369+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "Rilp6gFvti_-UuMZHXcm7X_GV3lNe-C8SG_3jLX6Tsk",
+      "expires_at": "2025-09-15T13:51:27.772369+00:00",
+      "is_active": true,
+      "last_activity": "2025-09-15T05:53:01.254384+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 26,
+      "created_at": "2025-09-15T05:51:27.789375+00:00",
+      "updated_at": "2025-09-15T05:53:01.254384+00:00"
+    },
+    {
+      "user_id": 21,
+      "session_token": "AR2BCrvxSmoknQhUM1EtdTQXAl8bMOLJODAsqwBkrF4",
+      "expires_at": "2025-09-15T13:53:15.430125+00:00",
+      "is_active": true,
+      "last_activity": "2025-09-15T05:54:26.868037+00:00",
+      "ip_address": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+      "id": 27,
+      "created_at": "2025-09-15T05:53:15.430125+00:00",
+      "updated_at": "2025-09-15T05:54:26.868037+00:00"
     }
   ],
   "conversation_history": [
@@ -1220,6 +1244,46 @@
       "id": 43,
       "created_at": "2025-09-15T05:34:58.232624+00:00",
       "updated_at": "2025-09-15T05:34:58.232624+00:00"
+    },
+    {
+      "session_id": 26,
+      "question": "Hey",
+      "answer": "{\"response\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\"}",
+      "timestamp": "2025-09-15T05:52:19.261413+00:00",
+      "response_time_ms": 5054,
+      "id": 44,
+      "created_at": "2025-09-15T05:52:19.261413+00:00",
+      "updated_at": "2025-09-15T05:52:19.261413+00:00"
+    },
+    {
+      "session_id": 26,
+      "question": "Show me my policies",
+      "answer": "{\"response\": \"Agent stopped due to iteration limit or time limit.\"}",
+      "timestamp": "2025-09-15T05:53:05.894537+00:00",
+      "response_time_ms": 8207,
+      "id": 45,
+      "created_at": "2025-09-15T05:53:05.894537+00:00",
+      "updated_at": "2025-09-15T05:53:05.894537+00:00"
+    },
+    {
+      "session_id": 27,
+      "question": "Show me policies for customer ID 1",
+      "answer": "{\"response\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}",
+      "timestamp": "2025-09-15T05:53:53.675948+00:00",
+      "response_time_ms": 29964,
+      "id": 46,
+      "created_at": "2025-09-15T05:53:53.675948+00:00",
+      "updated_at": "2025-09-15T05:53:53.675948+00:00"
+    },
+    {
+      "session_id": 27,
+      "question": "Show me policy details for polciy ID POL001",
+      "answer": "{\"response\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}",
+      "timestamp": "2025-09-15T05:55:04.225039+00:00",
+      "response_time_ms": 38838,
+      "id": 47,
+      "created_at": "2025-09-15T05:55:04.225039+00:00",
+      "updated_at": "2025-09-15T05:55:04.225039+00:00"
     }
   ],
   "llm_logs": [
@@ -2212,20 +2276,92 @@
       "id": 58,
       "created_at": "2025-09-15T05:34:58.256823+00:00",
       "updated_at": "2025-09-15T05:34:58.256823+00:00"
+    },
+    {
+      "session_id": 26,
+      "request_payload": "{\"input\": \"Hey\", \"user_id\": 21, \"type\": \"greeting\", \"classification_time_ms\": 975, \"timestamp\": \"2025-09-15T05:52:19.274981+00:00\"}",
+      "response_payload": "{\"output\": \"Hello surmishra! \\ud83d\\udc4b I'm InsuraGenie, your AI insurance assistant. How can I help you with your insurance needs today? I can assist you with:\\n\\n\\u2022 Policy information and coverage details\\n\\u2022 Filing and checking claim status\\n\\u2022 Understanding your benefits\\n\\u2022 General insurance questions\\n\\u2022 Document queries\\n\\nWhat would you like to know about?\", \"type\": \"direct_greeting_response\", \"total_time_ms\": 5054}",
+      "model_used": "direct_response",
+      "tokens_used": {
+        "input_tokens": 1,
+        "output_tokens": 54
+      },
+      "cost": null,
+      "response_time_ms": 5054,
+      "timestamp": "2025-09-15T05:52:19.274981+00:00",
+      "success": true,
+      "error": null,
+      "id": 59,
+      "created_at": "2025-09-15T05:52:19.274981+00:00",
+      "updated_at": "2025-09-15T05:52:19.274981+00:00"
+    },
+    {
+      "session_id": 26,
+      "request_payload": "{\"input\": \"Show me my policies\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:53:05.926993+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"Agent stopped due to iteration limit or time limit.\"}, \"formatted_response\": {\"response\": \"Agent stopped due to iteration limit or time limit.\"}, \"agent_time_ms\": 1330, \"total_time_ms\": 8207}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 5.2,
+        "estimated_output_tokens": 13.0
+      },
+      "cost": null,
+      "response_time_ms": 1330,
+      "timestamp": "2025-09-15T05:53:05.927986+00:00",
+      "success": true,
+      "error": null,
+      "id": 60,
+      "created_at": "2025-09-15T05:53:05.927986+00:00",
+      "updated_at": "2025-09-15T05:53:05.927986+00:00"
+    },
+    {
+      "session_id": 27,
+      "request_payload": "{\"input\": \"Show me policies for customer ID 1\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:53:53.679991+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}, \"formatted_response\": {\"response\": \"The customer has 2 active policies: POL001 (Auto) and POL002 (Home).\"}, \"agent_time_ms\": 23484, \"total_time_ms\": 29964}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 9.1,
+        "estimated_output_tokens": 15.600000000000001
+      },
+      "cost": null,
+      "response_time_ms": 23484,
+      "timestamp": "2025-09-15T05:53:53.679991+00:00",
+      "success": true,
+      "error": null,
+      "id": 61,
+      "created_at": "2025-09-15T05:53:53.679991+00:00",
+      "updated_at": "2025-09-15T05:53:53.679991+00:00"
+    },
+    {
+      "session_id": 27,
+      "request_payload": "{\"input\": \"Show me policy details for polciy ID POL001\", \"user_id\": 21, \"timestamp\": \"2025-09-15T05:55:04.230039+00:00\"}",
+      "response_payload": "{\"output\": {\"output\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}, \"formatted_response\": {\"response\": \"The policy details for policy ID POL001 are:\\nPolicy ID: POL001\\nCustomer ID: 1\\nCustomer Name: John Doe\\nPolicy Type: Auto\\nCoverage Amount: $50,000.00\\nPremium: $1,200.00\\nStart Date: 2023-01-01\\nEnd Date: 2024-01-01\\nStatus: Active\\nDeductible: $500.00\\nVehicle Info: Make - Toyota, Model - Camry, Year - 2020, VIN - 1HGBH41JXMN109186, License Plate - ABC-1234\\nRelated Claims Count: 2\"}, \"agent_time_ms\": 35540, \"total_time_ms\": 38838}",
+      "model_used": "llama-3.1-8b-instant",
+      "tokens_used": {
+        "estimated_input_tokens": 10.4,
+        "estimated_output_tokens": 61.1
+      },
+      "cost": null,
+      "response_time_ms": 35540,
+      "timestamp": "2025-09-15T05:55:04.230039+00:00",
+      "success": true,
+      "error": null,
+      "id": 62,
+      "created_at": "2025-09-15T05:55:04.230039+00:00",
+      "updated_at": "2025-09-15T05:55:04.230039+00:00"
     }
   ],
   "metadata": {
     "version": "1.0",
     "created_at": "2025-09-14T15:00:00Z",
-    "last_updated": "2025-09-15T05:34:58.256823+00:00",
+    "last_updated": "2025-09-15T05:55:04.230039+00:00",
     "total_records": {
       "users": 21,
       "policies": 8,
       "claims": 10,
       "documents": 5,
-      "sessions": 6,
-      "conversation_history": 43,
-      "llm_logs": 58
+      "sessions": 8,
+      "conversation_history": 47,
+      "llm_logs": 62
     },
     "schema_version": "2025.1",
     "description": "Comprehensive InsuraGenie database containing sample insurance data for development and testing"
